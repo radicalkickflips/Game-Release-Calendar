@@ -4,80 +4,8 @@ PRODID:-//Overworld IGDB Sync//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Upcoming Game Releases
 BEGIN:VEVENT
-UID:12a9fd3f1aacb3281f2d6bef4737c16175c876b3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Riders Republic (Nintendo Switch 2)
-DESCRIPTION:Developer: Ubisoft Annecy\n\nPublisher: Ubisoft Entertainment\n
- \nJump into the Riders Republic massive multiplayer playground! Bike\, ski
- \, snowboard\, or wingsuit across an open world sports paradise. Join a ma
- ssive multiplayer community and participate in an avalanche of diverse act
- ivities in real time with others!\n\nhttps://www.igdb.com/games/riders-rep
- ublic
-END:VEVENT
-BEGIN:VEVENT
-UID:8f5fe62bfec600421d6b3e400e3743256834954b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Pokémon Pokopia: Dazzling Decorations (Nintendo Switch 2)
-DESCRIPTION:Developer: Game Freak\, Omega Force\n\nPublisher: Nintendo\, Th
- e Pokémon Company\n\nHarness your passion for fashion with cute new access
- ories\, items\, and Pokémon.\n\nhttps://www.igdb.com/games/pokemon-pokopia
- -dazzling-decorations
-END:VEVENT
-BEGIN:VEVENT
-UID:303aec4acaf8d370d35f7feb267e7cdf6b229960@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Professor Layton and the New World of Steam (Nintendo Switch\, Nint
- endo Switch 2\, PC (Microsoft Windows)\, PlayStation 5)
-DESCRIPTION:Developer/Publisher: LEVEL-5\n\nSet in America after the end of
-  the Wild West era\, this new adventure takes place in Steam Bison\, a rem
- arkable town of invention transformed by rapid advances in steam technolog
- y. But as something mysterious is taking place there\, Professor Layton an
- d Luke find themselves drawn into a new adventure.\n\nhttps://www.igdb.com
- /games/professor-layton-and-the-new-world-of-steam
-END:VEVENT
-BEGIN:VEVENT
-UID:77184a340d1f8efc879170caef14e7a0febb97f6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Stage Tour (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStatio
- n 5\, Xbox Series X|S)
-DESCRIPTION:Developer/Publisher: RedOctane Games\n\nStage Tour is a rhythm-
- action game that blends familiar\, accessible note-highway gameplay with e
- xciting modern twists. It’s poised to rekindle the flame of plastic-instru
- ment rhythm gaming with new features and modes\, diverse bandmates and ins
- truments\, competitive depth\, and seasonal events.\n\nhttps://www.igdb.co
- m/games/stage-tour
-END:VEVENT
-BEGIN:VEVENT
-UID:a73ccc27daeb8711c2fbef753148ac35c0374d6a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Attack on Titan 3 (Nintendo Switch 2\, PC (Microsoft Windows)\, Pla
- yStation 5\, Xbox Series X|S)
-DESCRIPTION:Developer: Omega Force\n\nPublisher: Koei Tecmo Games\n\nExperi
- ence the story from beginning to end in the ultimate culmination of the At
- tack on Titan game series. The ODM action has been further refined\, deliv
- ering the most exhilarating and stylish combat the series has ever seen.\n
- \nhttps://www.igdb.com/games/attack-on-titan-3
-END:VEVENT
-BEGIN:VEVENT
-UID:0373a88182ea824a6d6d2b8dfa31b3f9a09c281a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Attack on Titan 3: Digital Deluxe Edition (Nintendo Switch 2\, PC (
- Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
-DESCRIPTION:Developer: Omega Force\n\nPublisher: Koei Tecmo\n\nExperience t
- he story from beginning to end in the ultimate culmination of the Attack o
- n Titan game series. The ODM action has been further refined\, delivering 
- the most exhilarating and stylish combat the series has ever seen.\n\nhttp
- s://www.igdb.com/games/attack-on-titan-3-digital-deluxe-edition
-END:VEVENT
-BEGIN:VEVENT
 UID:9010f6f8ea33898c04d238c43bc617fb9bf17f2d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Path of Exile 2 (PC (Microsoft Windows)\, PlayStation 5\, Xbox Seri
  es X|S)
@@ -91,7 +19,7 @@ DESCRIPTION:Developer: Grinding Gear Games\n\nPublisher: Grinding Gear Game
 END:VEVENT
 BEGIN:VEVENT
 UID:114743bfd9f6589d2b15683cef525f1f68245aaf@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:Hollow Knight: Silksong - Sea of Sorrow (Nintendo Switch\, Nintendo
   Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -102,7 +30,7 @@ DESCRIPTION:Developer/Publisher: Team Cherry\n\nVoyage across and beneath t
 END:VEVENT
 BEGIN:VEVENT
 UID:a5a76a41a1affead7906410a49da76362c034681@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Dome Keeper (Nintendo Switch\, PlayStation 5)
 DESCRIPTION:Developer: Bippinbits\n\nPublisher: Raw Fury\n\nDefend against 
@@ -116,7 +44,7 @@ DESCRIPTION:Developer: Bippinbits\n\nPublisher: Raw Fury\n\nDefend against
 END:VEVENT
 BEGIN:VEVENT
 UID:da64a4154eb22acfb15bd88aa2659d416a72f98e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Silver Palace (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Publisher: Elementa\n\nSilver Palace is an upcoming open‑world 
@@ -142,7 +70,7 @@ DESCRIPTION:Publisher: Elementa\n\nSilver Palace is an upcoming open‑world
 END:VEVENT
 BEGIN:VEVENT
 UID:783b100cbd230781820390fa635e22b3b7155235@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Frostpunk 2: The Surge (PC (Microsoft Windows)\, PlayStation 5\, Xb
  ox Series X|S)
@@ -151,20 +79,18 @@ DESCRIPTION:Developer/Publisher: 11 bit studios\n\nExperience a highly stor
  \nhttps://www.igdb.com/games/frostpunk-2-the-surge
 END:VEVENT
 BEGIN:VEVENT
-UID:f8e239b86a9ac6bf050f024dfeab4af03ea55b61@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261216
-SUMMARY:There Are No Ghosts at the Grand (PC (Microsoft Windows))
-DESCRIPTION:Developer/Publisher: Friday Sundae\n\nInherit a crumbling Engli
- sh hotel and restore it by day—while battling ghosts by night. With a sard
- onic cat\, a talking power tool\, and a twisting supernatural plot\, this 
- is a musical mystery unlike any other. Will you be able to hold it togethe
- r while everything around you falls apart?\n\nhttps://www.igdb.com/games/t
- here-are-no-ghosts-at-the-grand
+UID:fde61d0a39da02b829211e31c17ced61634c9a3c@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Ratchet & Clank (PlayStation 5)
+DESCRIPTION:Developer: Insomniac Games\n\nPublisher: Sony Interactive Enter
+ tainment\n\nA port of Ratchet & Clank\, originally released on PS2\, enhan
+ ced with up-rendering\, rewind\, quick save\, and custom video filters.\n\
+ nhttps://www.igdb.com/games/ratchet-and-clank--3
 END:VEVENT
 BEGIN:VEVENT
 UID:dccbe84dbe730b7c5b17fef165d08b2d69e19d54@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Genshin Impact: The World She Loves (PC (Microsoft Windows)\, PlayS
  tation 5\, Xbox Series X|S)
@@ -176,8 +102,19 @@ DESCRIPTION:Developer: Cognosphere\, HoYoverse\, miHoYo\n\nPublisher: HoYov
  ld-she-loves
 END:VEVENT
 BEGIN:VEVENT
+UID:eeb245fee1c4275a15d04bb144b4991affc2596e@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:The Precinct (Nintendo Switch 2)
+DESCRIPTION:Developer: Fallen Tree Games\n\nPublisher: Kwalee\n\nAverno Cit
+ y\, 1983. Gangs rule the streets and your father lies restless in his grav
+ e. Clean up the city\, uncover the truth\, and embark on thrilling vehicle
+  chases through destructible environments in this neon-noir action sandbox
+  police game.\n\nhttps://www.igdb.com/games/the-precinct
+END:VEVENT
+BEGIN:VEVENT
 UID:13e74c966c229cf49ff364432550969632fed8bf@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Nioh 3: Bloody Insurrection (PC (Microsoft Windows)\, PlayStation 5
  )
@@ -185,8 +122,20 @@ DESCRIPTION:Developer: Team NINJA\n\nPublisher: Koei Tecmo\n\nThe second Ni
  oh 3 DLC\n\nhttps://www.igdb.com/games/nioh-3-bloody-insurrection
 END:VEVENT
 BEGIN:VEVENT
+UID:db39a97b9f1bf95c6dd92f3cabb9c1945417eaa2@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Echoes of Aincrad: Genesis Maidens (PC (Microsoft Windows)\, PlaySt
+ ation 5\, Xbox Series X|S)
+DESCRIPTION:Developer: Game Studio Inc.\n\nPublisher: Bandai Namco Entertai
+ nment\n\n“Genesis Maidens” brings a new storyline and side quests that ext
+ end players’ journey across new areas of Floors 1 and 2 of Aincrad\, while
+  introducing a new ally: Misumi Tozawa\, better known as Mito.\n\nhttps://
+ www.igdb.com/games/echoes-of-aincrad-genesis-maidens
+END:VEVENT
+BEGIN:VEVENT
 UID:b2578dc45494c72166b774f7d3af34ecbd0bece3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:DayZ (Nintendo Switch 2)
 DESCRIPTION:Developer/Publisher: Bohemia Interactive\n\nDayZ is a hardcore 
@@ -199,7 +148,7 @@ DESCRIPTION:Developer/Publisher: Bohemia Interactive\n\nDayZ is a hardcore
 END:VEVENT
 BEGIN:VEVENT
 UID:ff9cddd458e3438b76e97efa5137fea7ba4f24c9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Sayonara Wild Hearts (Nintendo Switch 2)
 DESCRIPTION:Developer: Simogo\n\nPublisher: Annapurna Interactive\n\nSayona
@@ -210,7 +159,7 @@ DESCRIPTION:Developer: Simogo\n\nPublisher: Annapurna Interactive\n\nSayona
 END:VEVENT
 BEGIN:VEVENT
 UID:f2883b6816838d02ff6d280a65d8b17e8eba5a33@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Nekopara Sekai Connect (PC (Microsoft Windows))
 DESCRIPTION:Developer: Good Smile Company\, NEKO WORKs\n\nPublisher: Good S
@@ -220,7 +169,7 @@ DESCRIPTION:Developer: Good Smile Company\, NEKO WORKs\n\nPublisher: Good S
 END:VEVENT
 BEGIN:VEVENT
 UID:c27998715254dd14c95cb639a66588d79d671cca@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Akatori (Nintendo Switch)
 DESCRIPTION:Developer: Contrast Games\n\nPublisher: Games Harbor\n\nA color
@@ -231,7 +180,7 @@ DESCRIPTION:Developer: Contrast Games\n\nPublisher: Games Harbor\n\nA color
 END:VEVENT
 BEGIN:VEVENT
 UID:b5981458df4fcc5579997e37fa34891b3ace2f82@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Townseek (PC (Microsoft Windows))
 DESCRIPTION:Developer: Whales And Games\n\nPublisher: Super Rare Originals\
@@ -244,7 +193,7 @@ DESCRIPTION:Developer: Whales And Games\n\nPublisher: Super Rare Originals\
 END:VEVENT
 BEGIN:VEVENT
 UID:353427bacdbfeab2ae982c222297896568e594cf@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Warhammer 40\,000: Space Marine II (Nintendo Switch 2)
 DESCRIPTION:Developer: Saber Interactive\n\nPublisher: Focus Entertainment\
@@ -260,7 +209,7 @@ DESCRIPTION:Developer: Saber Interactive\n\nPublisher: Focus Entertainment\
 END:VEVENT
 BEGIN:VEVENT
 UID:fa90f5a52c657d8835655dfb1c9a606f67a15b2c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:The Bornless (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Cathedral Studios\n\nThe Bornless is an FP
@@ -279,7 +228,7 @@ DESCRIPTION:Developer/Publisher: Cathedral Studios\n\nThe Bornless is an FP
 END:VEVENT
 BEGIN:VEVENT
 UID:5f9da25abc1223b05e9f36c3677a78ff472fb33e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Thick as Thieves (PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: OtherSide Entertainment\n\nPublisher: Megabit Publis
@@ -294,7 +243,7 @@ DESCRIPTION:Developer: OtherSide Entertainment\n\nPublisher: Megabit Publis
 END:VEVENT
 BEGIN:VEVENT
 UID:8cb0ab1b721677f32da476165ff48b0f0beb082c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:LumenTale: Memories of Trey (PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Beehive Studios\n\nPublisher: Team17\n\nLumenTale: M
@@ -306,7 +255,7 @@ DESCRIPTION:Developer: Beehive Studios\n\nPublisher: Team17\n\nLumenTale: M
 END:VEVENT
 BEGIN:VEVENT
 UID:35baf60a71bbd771c982c7cae05c51b75d8bdc4c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Elden Ring: Shadow of the Erdtree (Nintendo Switch 2)
 DESCRIPTION:Developer: FromSoftware\n\nPublisher: Bandai Namco Entertainmen
@@ -319,7 +268,7 @@ DESCRIPTION:Developer: FromSoftware\n\nPublisher: Bandai Namco Entertainmen
 END:VEVENT
 BEGIN:VEVENT
 UID:68bf769bb4ff336e43fc877bb0ee5bb404f3eb1c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Breathedge 2 (PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: RedRuins Softworks\n\nPublisher: HypeTrain Digital\n
@@ -330,7 +279,7 @@ DESCRIPTION:Developer: RedRuins Softworks\n\nPublisher: HypeTrain Digital\n
 END:VEVENT
 BEGIN:VEVENT
 UID:dddaf5abd8346fb255f8e46b9c3bdc74c12647f1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Enginefall (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Red Rover Interactive\n\nEnginefall is a p
@@ -342,7 +291,7 @@ DESCRIPTION:Developer/Publisher: Red Rover Interactive\n\nEnginefall is a p
 END:VEVENT
 BEGIN:VEVENT
 UID:45f838c24ee3b06ba9827f36d47ce3b90b069b25@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Truckful (PlayStation 5)
 DESCRIPTION:Developer: MythicOwl\n\nPublisher: MythicOwl\, PocketPair\n\nDr
@@ -353,7 +302,7 @@ DESCRIPTION:Developer: MythicOwl\n\nPublisher: MythicOwl\, PocketPair\n\nDr
 END:VEVENT
 BEGIN:VEVENT
 UID:08f0e974b718dadafe3ef6ef5ebeb5ca86c60172@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:King of Meat (Nintendo Switch)
 DESCRIPTION:Developer: Glowmade\n\nPublisher: Amazon Games\n\nKing of Meat 
@@ -365,7 +314,7 @@ DESCRIPTION:Developer: Glowmade\n\nPublisher: Amazon Games\n\nKing of Meat
 END:VEVENT
 BEGIN:VEVENT
 UID:ba758205c2aa24e2140d5b4d984db4e7fddbe6b7@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Inazuma Eleven Re (Nintendo Switch\, Nintendo Switch 2\, PC (Micros
  oft Windows)\, PlayStation 5)
@@ -375,7 +324,7 @@ DESCRIPTION:Developer/Publisher: LEVEL-5\n\nThe story that started Inazuma
 END:VEVENT
 BEGIN:VEVENT
 UID:b56dbec4ff3c20efe8404e3579df5e3bf1c1ae75@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Into the Fire (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Starward Industries\n\nRace an exploding v
@@ -386,7 +335,7 @@ DESCRIPTION:Developer/Publisher: Starward Industries\n\nRace an exploding v
 END:VEVENT
 BEGIN:VEVENT
 UID:d041e867cf33de321c4e59b68cc8a847123998ab@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Haunted by Femboy (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Softboi Games\n\nIn this choice-based NSFW
@@ -398,7 +347,7 @@ DESCRIPTION:Developer/Publisher: Softboi Games\n\nIn this choice-based NSFW
 END:VEVENT
 BEGIN:VEVENT
 UID:fe18ea731787dff01305460b2ac56cfd8ce67836@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Blackfrost: The Long Dark 2 (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Hinterland Studio Inc.\n\nA year after the
@@ -409,19 +358,8 @@ DESCRIPTION:Developer/Publisher: Hinterland Studio Inc.\n\nA year after the
  db.com/games/blackfrost-the-long-dark-2
 END:VEVENT
 BEGIN:VEVENT
-UID:26fb69d30abf790fca02201ff36332dc45abdec6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:Clawsome (PC (Microsoft Windows))
-DESCRIPTION:Developer: Cometa Games\n\nPublisher: Whitethorn Games\n\nContr
- ol a claw in a chaotic world where grabbing prizes is harder than it looks
- ! Avoid moving platforms\, disappearing objects\, and unexpected twists wh
- ile building your own diorama with the trophies you collect.\n\nhttps://ww
- w.igdb.com/games/clawsome
-END:VEVENT
-BEGIN:VEVENT
 UID:e9d0dc1507b1fb1349eaefba4a29faac9dd81a67@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Dark Mass (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S
  )
@@ -432,7 +370,7 @@ DESCRIPTION:Developer/Publisher: Path Games\n\nDark Mass is a fully underwa
 END:VEVENT
 BEGIN:VEVENT
 UID:cda58b31a5eb59e74921a3ec6cd8eafb9c89f403@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Starseeker: Astroneer Expeditions (Nintendo Switch\, Nintendo Switc
  h 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -446,7 +384,7 @@ DESCRIPTION:Developer: System Era Softworks\n\nPublisher: Devolver Digital\
 END:VEVENT
 BEGIN:VEVENT
 UID:f5469d6409a4018c278d0c5966e59b65441d85e6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Hozy (Nintendo Switch)
 DESCRIPTION:Developer: Come On Studio\n\nPublisher: tinyBuild\n\nTransform 
@@ -455,7 +393,7 @@ DESCRIPTION:Developer: Come On Studio\n\nPublisher: tinyBuild\n\nTransform
 END:VEVENT
 BEGIN:VEVENT
 UID:65c93540b49e5aec171ffa41d87b2c52cb35c3e7@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Mudang: Two Hearts (PC (Microsoft Windows)\, PlayStation 5\, Xbox S
  eries X|S)
@@ -466,7 +404,7 @@ DESCRIPTION:Developer/Publisher: EVR Studio\n\nMUDANG: Two Hearts is a narr
 END:VEVENT
 BEGIN:VEVENT
 UID:50151666abbefd2c3e300c78b02750b98d1571ed@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Wildekin (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer: Cute Newt\n\nPublisher: Chucklefish Games\n\nWildeki
@@ -476,7 +414,7 @@ DESCRIPTION:Developer: Cute Newt\n\nPublisher: Chucklefish Games\n\nWildeki
 END:VEVENT
 BEGIN:VEVENT
 UID:40338263e8f523c5e34f1ff1f380c7f425442509@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Bellum (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Astarte Industries\n\nBellum is the next e
@@ -490,7 +428,7 @@ DESCRIPTION:Developer/Publisher: Astarte Industries\n\nBellum is the next e
 END:VEVENT
 BEGIN:VEVENT
 UID:8bbbc830c5403c3041cba9f37d2c692acd811abf@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Two Point Museum: Zooseum (Nintendo Switch 2)
 DESCRIPTION:Developer: Two Point Studios\n\nPublisher: Sega\n\nNow hiring f
@@ -500,7 +438,7 @@ DESCRIPTION:Developer: Two Point Studios\n\nPublisher: Sega\n\nNow hiring f
 END:VEVENT
 BEGIN:VEVENT
 UID:95863baa20416cca04354d27fcffdd8b6454955c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Jigrift (PC (Microsoft Windows))
 DESCRIPTION:Developer: Empty Castle Games\n\nPublisher: Whitethorn Games\n\
@@ -510,7 +448,7 @@ DESCRIPTION:Developer: Empty Castle Games\n\nPublisher: Whitethorn Games\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:ad09af29779a215754831d38649811d9458e5aca@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Mechborn (Nintendo Switch\, Nintendo Switch 2\, PC (Microsoft Windo
  ws)\, PlayStation 5\, Xbox Series X|S)
@@ -523,7 +461,7 @@ DESCRIPTION:Developer: Turtle Juice\n\nPublisher: Curve Games\n\nProtect Ea
 END:VEVENT
 BEGIN:VEVENT
 UID:c32e428f578969dd04d99451f0a854d34c2efe87@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Reanimal: The Expanded World - Chapter 2 (Nintendo Switch 2\, PC (M
  icrosoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -532,7 +470,7 @@ DESCRIPTION:Developer: Tarsier Studios\n\nPublisher: THQ Nordic\n\nhttps://
 END:VEVENT
 BEGIN:VEVENT
 UID:50b523d6cc7229cc26a8bca9a0a9fb68e87cbac8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Vaunted (PC (Microsoft Windows))
 DESCRIPTION:Publisher: Hooded Horse\n\nThe score of a lifetime hangs in the
@@ -543,7 +481,7 @@ DESCRIPTION:Publisher: Hooded Horse\n\nThe score of a lifetime hangs in the
 END:VEVENT
 BEGIN:VEVENT
 UID:184f1518efec73af467c0691e42c8aa726805602@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Forza Horizon 6: Treasure Map (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -555,7 +493,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0be33c27abca0f7fdf750600ddab212a50b005@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:What Goes Up (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series 
  X|S)
@@ -566,7 +504,7 @@ DESCRIPTION:Publisher: Team17\n\nA chaotic co-op physics-building game wher
 END:VEVENT
 BEGIN:VEVENT
 UID:d7cab1de3ca8c0e040dc4225ff89c2357992f687@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Hozy Hideaways (Nintendo Switch\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Come On Studio\n\nPublisher: tinyBuild\n\nA free DLC
@@ -578,7 +516,7 @@ DESCRIPTION:Developer: Come On Studio\n\nPublisher: tinyBuild\n\nA free DLC
 END:VEVENT
 BEGIN:VEVENT
 UID:43c6f188c7e4fe1e57ada645cc35e97bcb847d46@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Kingdom Two Crowns: Pharaoh Lands (Nintendo Switch)
 DESCRIPTION:Developer: Coatsink Software\, Noio\n\nPublisher: Raw Fury\n\nP
@@ -589,35 +527,8 @@ DESCRIPTION:Developer: Coatsink Software\, Noio\n\nPublisher: Raw Fury\n\nP
  dom-two-crowns-pharaoh-lands
 END:VEVENT
 BEGIN:VEVENT
-UID:eed8a05846c63069092dd4c41a5cb0d624c473a0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270101
-SUMMARY:RockBeasts (Nintendo Switch\, Nintendo Switch 2\, PlayStation 5\, X
- box Series X|S)
-DESCRIPTION:Developer: Lichthund\n\nPublisher: Critical Role\, Team17\n\nLe
- ad a band of misfits on a roller-coaster ride to stardom in the age of MTV
- \, rock anthems\, and bad haircuts. ROCKBEASTS is a story-driven\, role-pl
- aying management game that puts you in the shoes of a manager of an up-and
- -coming rock band.\n\nRock ‘n’ Roll Band Manager: This band has real poten
- tial\, but they need your help to live up to it. Their tunes can revolutio
- nize the music industry and redefine genres - but what good is a great son
- g if no one hears it? It’s your job to land your clients a record deal and
-  negotiate the terms on their behalf. Will you help them fight for their c
- reative freedom\, or sell them out to the industry bigwigs?\n\nCoffee and 
- Cigarettes for Breakfast: Sex\, drugs\, and rock ’n’ roll can only get you
-  so far. Somebody has to make sure the band is in shape to play the next g
- ig. This is where you come in. Make sure they eat a half-decent meal every
-  now and again\, fix their gear\, get them to rehearse… Hope you like herd
- ing cats!\n\nDon’t Stop Me Now: It’s your job to book the venue\, finalize
-  the setlist and ensure the gig goes according to the plan. Each successfu
- l performance is a step toward fame and glory. Sure\, that “club” was just
-  a grimy basement\, and the audience barely outnumbered the band - but eve
- n rock legends have to start somewhere\, right?\n\nhttps://www.igdb.com/ga
- mes/rockbeasts
-END:VEVENT
-BEGIN:VEVENT
 UID:8584bb576ad7f2c9afce9e303e419f56598b2f2f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Emberville (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Cygnus Cross\n\nHelp the citizens of Ember
@@ -628,7 +539,7 @@ DESCRIPTION:Developer/Publisher: Cygnus Cross\n\nHelp the citizens of Ember
 END:VEVENT
 BEGIN:VEVENT
 UID:2a9f5378cb7dd8d3eaa3c890a8f096c42510fcc8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Armatus (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5
  \, Xbox Series X|S)
@@ -641,7 +552,7 @@ DESCRIPTION:Developer: Counterplay Games\n\nPublisher: Fictions\n\nARMATUS
 END:VEVENT
 BEGIN:VEVENT
 UID:b889e628d3e5a41e482925b1c7a87a6ffdd2e8d5@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Danganronpa 2x2 (Nintendo Switch\, Nintendo Switch 2\, PC (Microsof
  t Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -656,7 +567,7 @@ DESCRIPTION:Developer: Gemdrops\, Inc.\n\nPublisher: Spike Chunsoft\n\nA ne
 END:VEVENT
 BEGIN:VEVENT
 UID:30ef472c2fbaee0c5f5d3c27b2170bf142320036@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Sovereign Tower (Nintendo Switch)
 DESCRIPTION:Developer: WILD WITS GAMES\n\nPublisher: Curve Games\n\nPlay as
@@ -668,7 +579,7 @@ DESCRIPTION:Developer: WILD WITS GAMES\n\nPublisher: Curve Games\n\nPlay as
 END:VEVENT
 BEGIN:VEVENT
 UID:999088b3334acef15b665fe98383d6d590ef1215@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Ananta (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Naked Rain\n\nPublisher: Exptional Global\, NetEase 
@@ -682,7 +593,7 @@ DESCRIPTION:Developer: Naked Rain\n\nPublisher: Exptional Global\, NetEase
 END:VEVENT
 BEGIN:VEVENT
 UID:c1e44a0010cf71f3d1ef0ccabf1f79221fe26456@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Stranger Than Heaven (PC (Microsoft Windows)\, PlayStation 5\, Xbox
   Series X|S)
@@ -696,7 +607,7 @@ DESCRIPTION:Developer: Ryu Ga Gotoku Studio\n\nPublisher: Sega\n\nStranger
 END:VEVENT
 BEGIN:VEVENT
 UID:f83f522258876f211aba8758c8b67bd0a0bebdda@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:TankRat (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Alpha Channel\n\nPublisher: Kepler Interactive\n\nA 
@@ -708,7 +619,7 @@ DESCRIPTION:Developer: Alpha Channel\n\nPublisher: Kepler Interactive\n\nA
 END:VEVENT
 BEGIN:VEVENT
 UID:984c6c0e3bc4215613bc2c0b19703aa2c4031dff@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Stranger Than Heaven: Collector's Edition (PlayStation 5\, Xbox Ser
  ies X|S)
@@ -721,7 +632,7 @@ DESCRIPTION:Developer: Ryu Ga Gotoku Studio\n\nPublisher: Sega\n\nStranger
 END:VEVENT
 BEGIN:VEVENT
 UID:b3b9fe3db82a0a048b969f04c825f739a4a74160@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Nitro Kid (Nintendo Switch\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Wildboy Studios\n\nPublisher: tinyBuild\n\nSynthwave
@@ -732,7 +643,7 @@ DESCRIPTION:Developer: Wildboy Studios\n\nPublisher: tinyBuild\n\nSynthwave
 END:VEVENT
 BEGIN:VEVENT
 UID:85c000aeb1bd63ceec4a93918119cbb24734d805@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Titan Quest II (PC (Microsoft Windows)\, PlayStation 5\, Xbox Serie
  s X|S)
@@ -745,7 +656,7 @@ DESCRIPTION:Developer: Grimlore Games\n\nPublisher: THQ Nordic\n\nNemesis\,
 END:VEVENT
 BEGIN:VEVENT
 UID:befde60ddccae511d7fcf3e117c962f3f06eb035@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Shutter Story (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Frostwood Interactive\n\nYour friend is co
@@ -754,8 +665,18 @@ DESCRIPTION:Developer/Publisher: Frostwood Interactive\n\nYour friend is co
  eir fate is in your hands.\n\nhttps://www.igdb.com/games/shutter-story
 END:VEVENT
 BEGIN:VEVENT
+UID:f9954ab3c1b9130bdbc66748662a27ab2f212e38@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Storyteller (Nintendo Switch 2\, PlayStation 5\, Xbox Series X|S)
+DESCRIPTION:Developer: Daniel Benmergui\n\nPublisher: Annapurna Interactive
+ \n\nWith Storyteller you are the one writing the stories! Start with a tit
+ le\, characters and settings and create your own twist on stories familiar
+  and new.\n\nhttps://www.igdb.com/games/storyteller--1
+END:VEVENT
+BEGIN:VEVENT
 UID:09c0e7a85957e27a61aa72cd695fcdf706d9151b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Panzer Dragoon Zwei: Remake (Nintendo Switch 2\, PC (Microsoft Wind
  ows)\, PlayStation 5\, Xbox Series X|S)
@@ -768,7 +689,7 @@ DESCRIPTION:Developer: MegaPixel Studio S.A.\, Storm Trident\n\nPublisher:
 END:VEVENT
 BEGIN:VEVENT
 UID:ac487d361e3df58daa319c475b9ebafcc137708a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Lelu (Nintendo Switch 2\, PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Publisher: Super Rare Originals\n\nGet your gears in motion for
@@ -785,7 +706,7 @@ DESCRIPTION:Publisher: Super Rare Originals\n\nGet your gears in motion for
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ff4dc7a34b66cf804f7629851e567922796258@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Frostrail (PC (Microsoft Windows))
 DESCRIPTION:Developer: FakeFish\n\nPublisher: Shiro Unlimited\n\nThrough th
@@ -797,7 +718,7 @@ DESCRIPTION:Developer: FakeFish\n\nPublisher: Shiro Unlimited\n\nThrough th
 END:VEVENT
 BEGIN:VEVENT
 UID:556850cf02e194e8982b072d6c4665397ac17add@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Forza Horizon 6 (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -812,7 +733,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:09833a14c4b9d10137058bea01ca01d209e80a2d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Forza Horizon 6: Premium Edition (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -825,7 +746,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:1890db1af34d65dbe3e48cf768e2f1edf7b03072@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Forza Horizon 6: VIP Membership (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -843,7 +764,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:4b6cca6f570eae97fd7f81a15d5101fe87e2ea33@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Forza Horizon 6: Italian Passion Car Pack (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -853,7 +774,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:7d2094633130cb6a1daceb5a24f6701d60288b45@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Forza Horizon 6: Expansion 1 (PC (Microsoft Windows)\, PlayStation 
  5\, Xbox Series X|S)
@@ -865,7 +786,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:3aba3a00a04b8ab3b643ccf353c76360d296265c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Dungeon Automata (PC (Microsoft Windows))
 DESCRIPTION:Developer: Medium-Rare Games\n\nPublisher: Kakehashi Games\, Ra
@@ -877,7 +798,7 @@ DESCRIPTION:Developer: Medium-Rare Games\n\nPublisher: Kakehashi Games\, Ra
 END:VEVENT
 BEGIN:VEVENT
 UID:e97f426b9d3737ade78f78e8d4e06e2b92277b16@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Forza Horizon 6 (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -892,7 +813,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd1fa98205c03dac850df69ac61e9ccd33e2e9b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Forza Horizon 6: Deluxe Edition (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -902,7 +823,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:63d31621c08637fe92e7b2f3fb4e5c24e35895f6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Forza Horizon 6: Welcome Pack (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -912,7 +833,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:00ec83a0ef58510a53fb5b85906c82047c7b936f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Forza Horizon 6: Time Attack Car Pack (PlayStation 5)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -922,7 +843,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:558a0e1a0df6ffd1e19845a82e19fd4d34a2bab4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Forza Horizon 6: 1990 Nissan #12 Skyline GT-R (BNR32 Gr.A) JTC (Pla
  yStation 5)
@@ -932,7 +853,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:32261374ea543111630daf2a759ffb4d0cc4d815@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Prison of Husks (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Glass Head Dolls\n\nPublisher: Glass Head Dolls\, Wi
@@ -943,111 +864,10 @@ DESCRIPTION:Developer: Glass Head Dolls\n\nPublisher: Glass Head Dolls\, Wi
  nhttps://www.igdb.com/games/prison-of-husks
 END:VEVENT
 BEGIN:VEVENT
-UID:19c6b790048d72172a93d3f6e8b0f3b2c040fd90@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Witchbrook (Nintendo Switch\, Nintendo Switch 2\, PC (Microsoft Win
- dows)\, PlayStation 5\, Xbox Series X|S)
-DESCRIPTION:Developer/Publisher: Chucklefish Games\n\nExperience the thrill
- s and pitfalls of school-life in Witchbrook! Discover a spellbinding isome
- tric pixel art world full of charm and intrigue in this richly detailed ma
- gical school and town life simulator.\n\nhttps://www.igdb.com/games/witchb
- rook
-END:VEVENT
-BEGIN:VEVENT
-UID:6a1a3205d7f88883e21ddba053fc3a4167c84b27@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Warhammer 40\,000: Dark Heresy (PC (Microsoft Windows)\, PlayStatio
- n 5\, Xbox Series X|S)
-DESCRIPTION:Developer/Publisher: Owlcat Games\n\nBecome an acolyte of the I
- nquisition in this grim dark\, party-based\, story-driven cRPG. Lead inves
- tigations\, uncover grand conspiracies\, master tactical combat\, and wage
-  a secret war against heresy. Make tough choices as a conduit of the God-E
- mperor’s will.\n\nhttps://www.igdb.com/games/warhammer-40000-dark-heresy
-END:VEVENT
-BEGIN:VEVENT
-UID:5155fe755f5a7c996ac6fcc62f909d76022144e0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Nioh 3 (Xbox Series X|S)
-DESCRIPTION:Developer: Team NINJA\n\nPublisher: Koei Tecmo Games\n\nIn the 
- latest game in the dark samurai action RPG series "Nioh\," you will need t
- o use both Samurai and Ninja combat styles in your battles against formida
- ble yokai as you explore a thrilling open world.\n\nhttps://www.igdb.com/g
- ames/nioh-3
-END:VEVENT
-BEGIN:VEVENT
-UID:d73c1e77e6ee133b28e7b376d95bafd619c9a726@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Until Dawn 2 (PlayStation 5)
-DESCRIPTION:Developer: Firesprite Ltd\n\nPublisher: Sony Interactive Entert
- ainment\n\nReady to die for likes? Join a team of ambitious ghost hunters 
- as they chase their next viral hit on a remote island haunted by a woman’s
-  chilling story of demons and ghostly phenomena.\n\nWhen the tale begins t
- o manifest in terrifying ways\, the group will have to fight their own fea
- r—and anything else that gets in their way – to get off the island alive. 
- Their lives are in your hands. Make every choice count.\n\nhttps://www.igd
- b.com/games/until-dawn-2
-END:VEVENT
-BEGIN:VEVENT
-UID:fe09b8ed0893b2430727626c7b2af8920a358db9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Metroid Ravenous (Nintendo Switch 2)
-DESCRIPTION:Developer: MercurySteam\n\nPublisher: Nintendo\n\nIt’s eat or b
- e eaten! Take control of Samus Aran\, a renowned bounty hunter ambushed by
-  unknown attackers and marooned on an unfamiliar moon. Gather your arsenal
- \, navigate a maze of corridors\, hunt down powerful bosses\, and use your
-  newly awakened Metroid instincts to devour your foes. You’ll need to stri
- ke quickly and aggressively with beams\, missiles\, and more—lest you beco
- me the enemy’s next meal.\n\nhttps://www.igdb.com/games/metroid-ravenous
-END:VEVENT
-BEGIN:VEVENT
-UID:bc97f9ddf5deecef370837be06c7fbca25cc5956@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Until Dawn 2: Digital Deluxe Edition (PlayStation 5)
-DESCRIPTION:Developer: Firesprite Ltd\n\nPublisher: Sony Interactive Entert
- ainment\n\nThe Digital Deluxe Edition includes:\n• Until Dawn 2\n• Y2K Neo
- n Vibes Pack – Themed costumes for all eight playable characters\n• Dioram
- as of Death – A Gallery to view each death in gruesome detail\n\nhttps://w
- ww.igdb.com/games/until-dawn-2-digital-deluxe-edition
-END:VEVENT
-BEGIN:VEVENT
-UID:1a49dc9bf58b7271d915f6fabfddc0bde41cc202@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Fate/Extra Record: Limited Edition (Nintendo Switch\, Nintendo Swit
- ch 2\, PlayStation 5)
-DESCRIPTION:Developer: TYPE-MOON\n\nPublisher: Marvelous\n\nIncludes an art
-  book with over 100 pages and a 3-disc soundtrack within a SteelBook.\n\nh
- ttps://www.igdb.com/games/fate-slash-extra-record-limited-edition
-END:VEVENT
-BEGIN:VEVENT
-UID:e7004882c67fb573727f177a4bdf2ad68da11e49@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270128
-SUMMARY:Metroid Ravenous: Special Edition (Nintendo Switch 2)
-DESCRIPTION:Developer: MercurySteam\n\nPublisher: Nintendo\n\nIt’s eat or b
- e eaten! Survive against vicious assailants to escape labyrinthine ruins\n
- \nTake control of Samus Aran\, a renowned bounty hunter ambushed by unknow
- n attackers and marooned on an unfamiliar moon. Gather your arsenal\, navi
- gate a maze of corridors\, hunt down powerful bosses\, and use your newly 
- awakened Metroid instincts to devour your foes. You’ll need to strike quic
- kly and aggressively with beams\, missiles\, and more—lest you become the 
- enemy’s next meal.\n\nGet an amiibo figure and more with Metroid Ravenous:
-  Special Edition\n\nThis Special Edition includes the Samus (Metroid Suit)
-  – Metroid Ravenous Series amiibo figure*\, which you can tap for in-game 
- extras. It also includes a SteelBook case.\n\nhttps://www.igdb.com/games/m
- etroid-ravenous-special-edition
-END:VEVENT
-BEGIN:VEVENT
-UID:51983c60c76c5ecb9f2277e875180ee372ffeea2@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20270129
-SUMMARY:RockBeasts (PC (Microsoft Windows))
+UID:76c5e14e9bab50458f82601bf58a470aaaa87f6a@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:RockBeasts (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Lichthund\n\nPublisher: Critical Role\, Team17\n\nLe
  ad a band of misfits on a roller-coaster ride to stardom in the age of MTV
  \, rock anthems\, and bad haircuts. ROCKBEASTS is a story-driven\, role-pl
@@ -1070,21 +890,121 @@ DESCRIPTION:Developer: Lichthund\n\nPublisher: Critical Role\, Team17\n\nLe
  mes/rockbeasts
 END:VEVENT
 BEGIN:VEVENT
-UID:81e88f7fdbf8de365f56631c7e1d55c7bcde3140@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+UID:19c6b790048d72172a93d3f6e8b0f3b2c040fd90@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Witchbrook (Nintendo Switch\, Nintendo Switch 2\, PC (Microsoft Win
+ dows)\, PlayStation 5\, Xbox Series X|S)
+DESCRIPTION:Developer/Publisher: Chucklefish Games\n\nExperience the thrill
+ s and pitfalls of school-life in Witchbrook! Discover a spellbinding isome
+ tric pixel art world full of charm and intrigue in this richly detailed ma
+ gical school and town life simulator.\n\nhttps://www.igdb.com/games/witchb
+ rook
+END:VEVENT
+BEGIN:VEVENT
+UID:6a1a3205d7f88883e21ddba053fc3a4167c84b27@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Warhammer 40\,000: Dark Heresy (PC (Microsoft Windows)\, PlayStatio
+ n 5\, Xbox Series X|S)
+DESCRIPTION:Developer/Publisher: Owlcat Games\n\nBecome an acolyte of the I
+ nquisition in this grim dark\, party-based\, story-driven cRPG. Lead inves
+ tigations\, uncover grand conspiracies\, master tactical combat\, and wage
+  a secret war against heresy. Make tough choices as a conduit of the God-E
+ mperor’s will.\n\nhttps://www.igdb.com/games/warhammer-40000-dark-heresy
+END:VEVENT
+BEGIN:VEVENT
+UID:5155fe755f5a7c996ac6fcc62f909d76022144e0@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Nioh 3 (Xbox Series X|S)
+DESCRIPTION:Developer: Team NINJA\n\nPublisher: Koei Tecmo Games\n\nIn the 
+ latest game in the dark samurai action RPG series "Nioh\," you will need t
+ o use both Samurai and Ninja combat styles in your battles against formida
+ ble yokai as you explore a thrilling open world.\n\nhttps://www.igdb.com/g
+ ames/nioh-3
+END:VEVENT
+BEGIN:VEVENT
+UID:d73c1e77e6ee133b28e7b376d95bafd619c9a726@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Until Dawn 2 (PlayStation 5)
+DESCRIPTION:Developer: Firesprite Ltd\n\nPublisher: Sony Interactive Entert
+ ainment\n\nReady to die for likes? Join a team of ambitious ghost hunters 
+ as they chase their next viral hit on a remote island haunted by a woman’s
+  chilling story of demons and ghostly phenomena.\n\nWhen the tale begins t
+ o manifest in terrifying ways\, the group will have to fight their own fea
+ r—and anything else that gets in their way – to get off the island alive. 
+ Their lives are in your hands. Make every choice count.\n\nhttps://www.igd
+ b.com/games/until-dawn-2
+END:VEVENT
+BEGIN:VEVENT
+UID:fe09b8ed0893b2430727626c7b2af8920a358db9@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Metroid Ravenous (Nintendo Switch 2)
+DESCRIPTION:Developer: MercurySteam\n\nPublisher: Nintendo\n\nIt’s eat or b
+ e eaten! Take control of Samus Aran\, a renowned bounty hunter ambushed by
+  unknown attackers and marooned on an unfamiliar moon. Gather your arsenal
+ \, navigate a maze of corridors\, hunt down powerful bosses\, and use your
+  newly awakened Metroid instincts to devour your foes. You’ll need to stri
+ ke quickly and aggressively with beams\, missiles\, and more—lest you beco
+ me the enemy’s next meal.\n\nhttps://www.igdb.com/games/metroid-ravenous
+END:VEVENT
+BEGIN:VEVENT
+UID:bc97f9ddf5deecef370837be06c7fbca25cc5956@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Until Dawn 2: Digital Deluxe Edition (PlayStation 5)
+DESCRIPTION:Developer: Firesprite Ltd\n\nPublisher: Sony Interactive Entert
+ ainment\n\nThe Digital Deluxe Edition includes:\n• Until Dawn 2\n• Y2K Neo
+ n Vibes Pack – Themed costumes for all eight playable characters\n• Dioram
+ as of Death – A Gallery to view each death in gruesome detail\n\nhttps://w
+ ww.igdb.com/games/until-dawn-2-digital-deluxe-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:1a49dc9bf58b7271d915f6fabfddc0bde41cc202@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Fate/Extra Record: Limited Edition (Nintendo Switch\, Nintendo Swit
+ ch 2\, PlayStation 5)
+DESCRIPTION:Developer: TYPE-MOON\n\nPublisher: Marvelous\n\nIncludes an art
+  book with over 100 pages and a 3-disc soundtrack within a SteelBook.\n\nh
+ ttps://www.igdb.com/games/fate-slash-extra-record-limited-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:e7004882c67fb573727f177a4bdf2ad68da11e49@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Metroid Ravenous: Special Edition (Nintendo Switch 2)
+DESCRIPTION:Developer: MercurySteam\n\nPublisher: Nintendo\n\nIt’s eat or b
+ e eaten! Survive against vicious assailants to escape labyrinthine ruins\n
+ \nTake control of Samus Aran\, a renowned bounty hunter ambushed by unknow
+ n attackers and marooned on an unfamiliar moon. Gather your arsenal\, navi
+ gate a maze of corridors\, hunt down powerful bosses\, and use your newly 
+ awakened Metroid instincts to devour your foes. You’ll need to strike quic
+ kly and aggressively with beams\, missiles\, and more—lest you become the 
+ enemy’s next meal.\n\nGet an amiibo figure and more with Metroid Ravenous:
+  Special Edition\n\nThis Special Edition includes the Samus (Metroid Suit)
+  – Metroid Ravenous Series amiibo figure*\, which you can tap for in-game 
+ extras. It also includes a SteelBook case.\n\nhttps://www.igdb.com/games/m
+ etroid-ravenous-special-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:89f101d303a4090afa58e78c269783cbf85bf357@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270201
-SUMMARY:Demi and the Fractured Dream (Nintendo Switch\, Nintendo Switch 2\,
-  PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
-DESCRIPTION:Developer: Yarn Owl Studios\n\nPublisher: Annapurna Interactive
- \n\nIn this action adventure\, play as Demi and venture through the wondro
- us world of Somnus. Tasked by a mysterious voice\, you must destroy the le
- gendary Accursed Beasts to save the world. Use your attacks and abilities 
- to slay enemies\, solve puzzles\, and uncover the truth behind an ancient 
- history.\n\nhttps://www.igdb.com/games/demi-and-the-fractured-dream
+SUMMARY:There Are No Ghosts at the Grand (PC (Microsoft Windows))
+DESCRIPTION:Developer/Publisher: Friday Sundae\n\nInherit a crumbling Engli
+ sh hotel and restore it by day—while battling ghosts by night. With a sard
+ onic cat\, a talking power tool\, and a twisting supernatural plot\, this 
+ is a musical mystery unlike any other. Will you be able to hold it togethe
+ r while everything around you falls apart?\n\nhttps://www.igdb.com/games/t
+ here-are-no-ghosts-at-the-grand
 END:VEVENT
 BEGIN:VEVENT
 UID:4e43f8b59e23c8c5448a18e962fb68641bb31992@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:Elta: Defy All Gods (PC (Microsoft Windows)\, PlayStation 5\, Xbox 
  Series X|S)
@@ -1096,7 +1016,7 @@ DESCRIPTION:Developer: Afterburner Studios\n\nPublisher: Focus Entertainmen
 END:VEVENT
 BEGIN:VEVENT
 UID:6f1d415c79a5f96734c5191e2bb5bf76837b0e44@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:He-Man and the Masters of the Universe: Dragon Pearl of Destruction
   (Nintendo Switch\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X
@@ -1110,7 +1030,7 @@ DESCRIPTION:Developer: Bitmap Bureau\n\nPublisher: Limited Run Games\n\nEte
 END:VEVENT
 BEGIN:VEVENT
 UID:4e09538f3e32cd703469a5df029e916098165974@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Metro 2039 (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|
  S)
@@ -1136,7 +1056,7 @@ DESCRIPTION:Developer: 4A Games\n\nPublisher: Deep Silver\n\nMETRO 2039 is
 END:VEVENT
 BEGIN:VEVENT
 UID:62e7a74a15d7c841eaf9459c88dfffd4c0598be4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Muramasa: Revenant Blades (Nintendo Switch\, Nintendo Switch 2\, PC
   (Microsoft Windows)\, PlayStation 5)
@@ -1149,7 +1069,7 @@ DESCRIPTION:Developer: Vanillaware\n\nPublisher: Marvelous\, Marvelous USA
 END:VEVENT
 BEGIN:VEVENT
 UID:d82d5c32158a2d3b71b0fdd406448f829d83ffcc@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:Romancing SaGa 3: Destinies United (Nintendo Switch\, Nintendo Swit
  ch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1163,7 +1083,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 2\, Xeen\n\nPublisher: S
 END:VEVENT
 BEGIN:VEVENT
 UID:409568dcb6f175e39bae407ac6fbb8dc365ccf81@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Outward 2 (PC (Microsoft Windows))
 DESCRIPTION:Developer: Nine Dots Studio\n\nPublisher: Nine Dots Publishing\
@@ -1175,7 +1095,7 @@ DESCRIPTION:Developer: Nine Dots Studio\n\nPublisher: Nine Dots Publishing\
 END:VEVENT
 BEGIN:VEVENT
 UID:5746181a8a8747773a81f6de97ece6e89556b62f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270209
 SUMMARY:Wardens of Avalon (PC (Microsoft Windows))
 DESCRIPTION:Developer: Runes Studio\n\nPublisher: DotEmu\, The Arcade Crew\
@@ -1187,7 +1107,7 @@ DESCRIPTION:Developer: Runes Studio\n\nPublisher: DotEmu\, The Arcade Crew\
 END:VEVENT
 BEGIN:VEVENT
 UID:e644346bd177a6a09b5cdbcbdba56ccac4ad3061@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:Tomb Raider: Legacy of Atlantis - Deluxe Edition (Nintendo Switch 2
  \, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1198,8 +1118,21 @@ DESCRIPTION:Developer: Crystal Dynamics\, Flying Wild Hog\n\nPublisher: Ama
  egacy-of-atlantis-deluxe-edition
 END:VEVENT
 BEGIN:VEVENT
+UID:d31e3f5c9404dbca2295eceb22356556fde45557@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270211
+SUMMARY:Demi and the Fractured Dream (Nintendo Switch\, Nintendo Switch 2\,
+  PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
+DESCRIPTION:Developer: Yarn Owl Studios\n\nPublisher: Annapurna Interactive
+ \n\nIn this action adventure\, play as Demi and venture through the wondro
+ us world of Somnus. Tasked by a mysterious voice\, you must destroy the le
+ gendary Accursed Beasts to save the world. Use your attacks and abilities 
+ to slay enemies\, solve puzzles\, and uncover the truth behind an ancient 
+ history.\n\nhttps://www.igdb.com/games/demi-and-the-fractured-dream
+END:VEVENT
+BEGIN:VEVENT
 UID:e9d7e38c4b1273fb1e1aee3522ae7505552ac87c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270212
 SUMMARY:Tomb Raider: Legacy of Atlantis (Nintendo Switch 2\, PC (Microsoft 
  Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1211,7 +1144,7 @@ DESCRIPTION:Developer: Crystal Dynamics\, Flying Wild Hog\n\nPublisher: Ama
 END:VEVENT
 BEGIN:VEVENT
 UID:66f868c30e9401ed5e33b8848cb8798d66db3421@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Yu-Gi-Oh! Tag Force GX (Nintendo Switch\, Nintendo Switch 2\, PC (M
  icrosoft Windows))
@@ -1220,7 +1153,7 @@ DESCRIPTION:Publisher: Konami\n\nDuel Alongside Your Partner and Forge Your
 END:VEVENT
 BEGIN:VEVENT
 UID:8fe6d87da893334590164b1eaae06d9634bceb93@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Fable (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -1230,7 +1163,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:80d631dc510dd72a0184b2b6b9fd3294fb9ae4b0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Persona 4 Revival (PC (Microsoft Windows)\, PlayStation 5\, Xbox Se
  ries X|S)
@@ -1248,7 +1181,7 @@ DESCRIPTION:Developer: P Studio\n\nPublisher: Atlus\, Sega\n\nWho’s on Air?
 END:VEVENT
 BEGIN:VEVENT
 UID:dd3beea8c7071d0a167e344e8ab1fb65f082f2b5@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Persona 4 Revival: Limited Box (PlayStation 5)
 DESCRIPTION:Developer: P Studio\n\nPublisher: Atlus\, Sega\n\nContains a Ma
@@ -1258,7 +1191,7 @@ DESCRIPTION:Developer: P Studio\n\nPublisher: Atlus\, Sega\n\nContains a Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5fc14740f426a29575bd929d86b618821175ca@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Persona 4 Revival: Digital Deluxe Edition (PC (Microsoft Windows)\,
   PlayStation 5\, Xbox Series X|S)
@@ -1267,7 +1200,7 @@ DESCRIPTION:Developer: P Studio\n\nPublisher: Atlus\, Sega\n\nhttps://www.i
 END:VEVENT
 BEGIN:VEVENT
 UID:f5e0f0059371adc9703127da959b38589e927965@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Persona 4 Revival: Digital Premium Edition (PC (Microsoft Windows)\
  , PlayStation 5\, Xbox Series X|S)
@@ -1280,7 +1213,7 @@ DESCRIPTION:Developer: P Studio\n\nPublisher: Sega\n\nPersona 4 Revival: P3
 END:VEVENT
 BEGIN:VEVENT
 UID:f0b428a84d20d08e1b3ed2e1deefed98ba40429b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Fable: Premium Edition (PC (Microsoft Windows)\, PlayStation 5\, Xb
  ox Series X|S)
@@ -1293,7 +1226,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:8c72ee10c866572205949cd56f7f073800161dae@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:Final Fantasy XIV: Evercold (Nintendo Switch 2\, PC (Microsoft Wind
  ows)\, PlayStation 5\, Xbox Series X|S)
@@ -1304,7 +1237,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 3\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:ce8eea8bfc8aec22da945513268722899fd86e3a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Fable (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
@@ -1314,7 +1247,7 @@ DESCRIPTION:Developer: Playground Games\n\nPublisher: Xbox Game Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:08aa173b7c89123ddfa6a175ae36d40e28a33e88@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Final Fantasy XIV: Evercold (Nintendo Switch 2\, PC (Microsoft Wind
  ows)\, PlayStation 5\, Xbox Series X|S)
@@ -1325,7 +1258,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 3\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:31510d7516d6c367fb9eb89bff10fda8b18a3e2b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Final Fantasy XIV: Evercold - Collector's Edition (Nintendo Switch 
  2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1335,7 +1268,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 3\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:6124f62a11a197d7a37e783185773cac0c731fd7@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories (Nintendo 
  Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1348,7 +1281,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nAtelier Karia tells
 END:VEVENT
 BEGIN:VEVENT
 UID:79aeaee7f50ae73a038c93450e2dc3ae199256ef@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - Premium 
  Box (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5)
@@ -1360,7 +1293,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nIncludes an artbook
 END:VEVENT
 BEGIN:VEVENT
 UID:9ee21878c72e132baaa0d2d74057b4edc949da29@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - Special 
  Premium Box (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5)
@@ -1373,7 +1306,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nContains an art boo
 END:VEVENT
 BEGIN:VEVENT
 UID:ad5075a84d4d82580bed81839b3eb7ad021f170b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - GS Saiky
  ou Galaxy Combo Set (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStat
@@ -1386,7 +1319,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nContains everything
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c7cdb5c45af2f09d06f1bcf47af0460582ad53@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - Famitsu 
  DX Pack (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5)
@@ -1397,7 +1330,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nContains an origina
 END:VEVENT
 BEGIN:VEVENT
 UID:aec37d7f1c7af978c1d33c68efbaed0d7f08d9b4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - Gamers S
  uper Limited Edition (Nintendo Switch 2\, PC (Microsoft Windows)\, PlaySta
@@ -1409,7 +1342,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nContains an origina
 END:VEVENT
 BEGIN:VEVENT
 UID:9f84c61f4e28111add14527e0def58408975761a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - Rakuten 
  Books Exclusive Set (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStat
@@ -1423,7 +1356,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nContains an origina
 END:VEVENT
 BEGIN:VEVENT
 UID:eb150447fb1a930c2a2a67049fbed2110471f15c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - WonderGO
  O Original Limited Set (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayS
@@ -1435,7 +1368,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nContains an origina
 END:VEVENT
 BEGIN:VEVENT
 UID:faaf68911e892131a9049e60e248f05a87c69501@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Hyrule Warriors: Age of Calamity - Definitive Edition (Nintendo Swi
  tch 2)
@@ -1446,7 +1379,7 @@ DESCRIPTION:Publisher: Nintendo\n\nExperience the events of the Great Calam
 END:VEVENT
 BEGIN:VEVENT
 UID:c514281ca181069481f2869be50c668f1506e9b9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - Amiami L
  imited Edition (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5
@@ -1455,8 +1388,18 @@ DESCRIPTION:Publisher: Koei Tecmo\n\nhttps://www.igdb.com/games/atelier-kar
  ia-the-night-kingdom-and-the-guide-of-memories-amiami-limited-edition
 END:VEVENT
 BEGIN:VEVENT
+UID:f9faaa6c44cf7dc75b1c98d4a1e0524d520768fb@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Atelier Karia: The Night Kingdom & the Guide of Memories - 7net Lim
+ ited 4-Pieces A6 Acrylic Plate Set (Nintendo Switch 2\, PlayStation 5)
+DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nhttps://www.igdb.co
+ m/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories-7net-lim
+ ited-4-pieces-a6-acrylic-plate-set
+END:VEVENT
+BEGIN:VEVENT
 UID:23d89986351cb752913402e8340177a7cce2bd30@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:No Rest for the Wicked (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer/Publisher: Moon Studios\n\nFrom Moon Studios\, the aw
@@ -1467,7 +1410,7 @@ DESCRIPTION:Developer/Publisher: Moon Studios\n\nFrom Moon Studios\, the aw
 END:VEVENT
 BEGIN:VEVENT
 UID:f0546b3477b5d19296683472ccb4da226b65367e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:God Save Birmingham (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Ocean Drive Studio\n\nDoom has come to Bir
@@ -1478,7 +1421,7 @@ DESCRIPTION:Developer/Publisher: Ocean Drive Studio\n\nDoom has come to Bir
 END:VEVENT
 BEGIN:VEVENT
 UID:211439a86d43fadba1c28278e9c6bcdd85117fee@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:Join Us (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: Wolf Haus Games\n\nLead a cult and prepare
@@ -1488,7 +1431,7 @@ DESCRIPTION:Developer/Publisher: Wolf Haus Games\n\nLead a cult and prepare
 END:VEVENT
 BEGIN:VEVENT
 UID:4594db0c7fbc9fe59345e6feecf40369aeddbd61@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:Dumpster Gang (Nintendo Switch 2\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Coyote House Games\n\nPublisher: Curve Games\n\nPlay
@@ -1499,7 +1442,7 @@ DESCRIPTION:Developer: Coyote House Games\n\nPublisher: Curve Games\n\nPlay
 END:VEVENT
 BEGIN:VEVENT
 UID:adbb8eb4b5ae6b68af3f597e10b4d612911c590f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270302
 SUMMARY:State of Decay 3 (PC (Microsoft Windows))
 DESCRIPTION:Developer: Undead Labs\n\nPublisher: Secret Mode\n\nUnite to su
@@ -1509,7 +1452,7 @@ DESCRIPTION:Developer: Undead Labs\n\nPublisher: Secret Mode\n\nUnite to su
 END:VEVENT
 BEGIN:VEVENT
 UID:aa8e343c51345421777cb6af4aaee28107778d77@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Cassette Beasts 2002 (Nintendo Switch 2\, PC (Microsoft Windows)\, 
  PlayStation 5\, Xbox Series X|S)
@@ -1523,7 +1466,7 @@ DESCRIPTION:Developer: Bytten Studio\n\nPublisher: Raw Fury\n\nJump back in
 END:VEVENT
 BEGIN:VEVENT
 UID:b119087d9fae49a0c88a287b5b994171a15ef15b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Trine 6: Together in Time (Nintendo Switch\, Nintendo Switch 2\, PC
   (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1536,7 +1479,7 @@ DESCRIPTION:Developer: Frozenbyte\n\nPublisher: Cooldown Games\n\nTrine 6:
 END:VEVENT
 BEGIN:VEVENT
 UID:1b24d4b5279cad7f94a8a6dc375b79a3897b43fc@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Wo Long 2: Wings of Ember (Nintendo Switch 2\, PC (Microsoft Window
  s)\, PlayStation 5\, Xbox Series X|S)
@@ -1548,7 +1491,7 @@ DESCRIPTION:Developer: Team NINJA\n\nPublisher: Koei Tecmo\n\nBorn from war
 END:VEVENT
 BEGIN:VEVENT
 UID:e6a798e08c9a0b22b098e3d0ec2af44f219deee4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Eternal Anima (Nintendo Switch 2\, PC (Microsoft Windows)\, PlaySta
  tion 5\, Xbox Series X|S)
@@ -1560,7 +1503,7 @@ DESCRIPTION:Developer/Publisher: Marvelous\n\nEmbark on an adventure across
 END:VEVENT
 BEGIN:VEVENT
 UID:9732e17922913f5abd2e949bba63b8520b68ec41@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Kirby and the World Beyond (Nintendo Switch 2)
 DESCRIPTION:Developer: HAL Laboratory\n\nPublisher: Nintendo\n\nGet ready t
@@ -1570,7 +1513,7 @@ DESCRIPTION:Developer: HAL Laboratory\n\nPublisher: Nintendo\n\nGet ready t
 END:VEVENT
 BEGIN:VEVENT
 UID:5a0fa50d46db0a95cf03ec1f71b546d43cfe971e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Eternal Anima: Limited Edition (Nintendo Switch 2\, PlayStation 5)
 DESCRIPTION:Developer/Publisher: Marvelous\n\nIncludes a copy of the game\,
@@ -1580,7 +1523,7 @@ DESCRIPTION:Developer/Publisher: Marvelous\n\nIncludes a copy of the game\,
 END:VEVENT
 BEGIN:VEVENT
 UID:3e0b8c25decd11a3dfc659d0c3a3d9e36bb18d4d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270305
 SUMMARY:Gundam Rogue Orbit (PC (Microsoft Windows)\, PlayStation 5\, Xbox S
  eries X|S)
@@ -1593,7 +1536,7 @@ DESCRIPTION:Developer: Bandai Namco Studios\n\nPublisher: Bandai Namco Ente
 END:VEVENT
 BEGIN:VEVENT
 UID:be9d35b5c79abe9eb57bf29799b6ed85f8cdcf5c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270309
 SUMMARY:Grave Seasons (Nintendo Switch\, PC (Microsoft Windows)\, PlayStati
  on 5\, Xbox Series X|S)
@@ -1605,7 +1548,7 @@ DESCRIPTION:Developer: Perfect Garbage\n\nPublisher: Blumhouse Games\n\nGra
 END:VEVENT
 BEGIN:VEVENT
 UID:362f0b92977df6b0243745c406ca956d0c2c7e25@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:Shadow of the Road (PC (Microsoft Windows))
 DESCRIPTION:Developer: Another Angle Games\n\nPublisher: Owlcat Games\n\nSh
@@ -1617,7 +1560,7 @@ DESCRIPTION:Developer: Another Angle Games\n\nPublisher: Owlcat Games\n\nSh
 END:VEVENT
 BEGIN:VEVENT
 UID:7647aa7f8303390d3d54df9b05bcbe3fc08d7eb1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:Trainwatch (PC (Microsoft Windows))
 DESCRIPTION:Developer: Harvester Games\n\nPublisher: 11 bit studios\n\nMeet
@@ -1629,7 +1572,7 @@ DESCRIPTION:Developer: Harvester Games\n\nPublisher: 11 bit studios\n\nMeet
 END:VEVENT
 BEGIN:VEVENT
 UID:d621478938fc55cb06e65ab1c91b287a70df4d89@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:Phase Zero (PC (Microsoft Windows))
 DESCRIPTION:Developer: Spina\n\nA grotesque illness binds the town of Flint
@@ -1640,7 +1583,7 @@ DESCRIPTION:Developer: Spina\n\nA grotesque illness binds the town of Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:540540ca12af92318db6150fde731cfe4542e7b0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:Road Kings (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|
  S)
@@ -1653,7 +1596,7 @@ DESCRIPTION:Developer: Saber Interactive\n\nPublisher: Focus Entertainment\
 END:VEVENT
 BEGIN:VEVENT
 UID:ecff5e6595f682af7106e4e1032b7ea3f0e7b9fa@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:The Talos Principle III (PC (Microsoft Windows)\, PlayStation 5\, X
  box Series X|S)
@@ -1665,7 +1608,7 @@ DESCRIPTION:Developer: Croteam\n\nPublisher: Devolver Digital\n\nThe Talos
 END:VEVENT
 BEGIN:VEVENT
 UID:17f21dc81f5a35e081d442573cf42160466e776c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:Nobunaga's Ambition: Hishou (Nintendo Switch 2\, PC (Microsoft Wind
  ows)\, PlayStation 5)
@@ -1674,7 +1617,7 @@ DESCRIPTION:Developer: Koei Tecmo Games\, Kou Shibusawa\n\nPublisher: Koei
 END:VEVENT
 BEGIN:VEVENT
 UID:34087007a4892f3f3a7c11873e06cb7132d595b2@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:007 First Light (Nintendo Switch 2)
 DESCRIPTION:Developer/Publisher: IO Interactive\n\n007 First Light is a thr
@@ -1685,7 +1628,7 @@ DESCRIPTION:Developer/Publisher: IO Interactive\n\n007 First Light is a thr
 END:VEVENT
 BEGIN:VEVENT
 UID:bcdbe595f491e5d94e16959ccd26616304a1c1f9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:The Apothecary Diaries: The False Imperial Brother (Nintendo Switch
  \, Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5)
@@ -1699,7 +1642,7 @@ DESCRIPTION:Developer: Gust\n\nPublisher: Koei Tecmo\n\nInvestigate mysteri
 END:VEVENT
 BEGIN:VEVENT
 UID:86a3b591aad1ccf2561c69c79ce31782ac0c4577@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270325
 SUMMARY:ReVamp (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Digital Sun Games\n\nRule as Dracula in th
@@ -1709,8 +1652,20 @@ DESCRIPTION:Developer/Publisher: Digital Sun Games\n\nRule as Dracula in th
  u couldn’t save.\n\nhttps://www.igdb.com/games/revamp
 END:VEVENT
 BEGIN:VEVENT
+UID:9a6d8687b32fd49d4245ef1d6a168c0030bca0da@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:Winning Post Dreams (Nintendo Switch\, Nintendo Switch 2\, PC (Micr
+ osoft Windows)\, PlayStation 5)
+DESCRIPTION:Developer/Publisher: Koei Tecmo Games\n\nWinning Post Dreams is
+  an authentic horse racing simulation game in which players take on the ro
+ le of an owner-breeder (horse owner and producer) and experience the drama
+  of horses and people in the horse racing world.\n\nhttps://www.igdb.com/g
+ ames/winning-post-dreams
+END:VEVENT
+BEGIN:VEVENT
 UID:59fbe780b8261598ea235aeeb1aec904e353055c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Vice Undercover (PC (Microsoft Windows))
 DESCRIPTION:Developer: Ancient Machine Studios\n\nPublisher: Skybound Games
@@ -1720,7 +1675,7 @@ DESCRIPTION:Developer: Ancient Machine Studios\n\nPublisher: Skybound Games
 END:VEVENT
 BEGIN:VEVENT
 UID:47831f44974c02e9e9e9168041ac03caf52e1c1b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Becrowned (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation
   5\, Xbox Series X|S)
@@ -1732,7 +1687,7 @@ DESCRIPTION:Developer: 13th Street Studio\n\nPublisher: Top Hat Studios\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:0862dfb21695506ac28018fe804cfb0ce55d4e81@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Inzoi (PlayStation 5)
 DESCRIPTION:Developer/Publisher: Krafton\n\nInZOI is a life simulation game
@@ -1749,7 +1704,7 @@ DESCRIPTION:Developer/Publisher: Krafton\n\nInZOI is a life simulation game
 END:VEVENT
 BEGIN:VEVENT
 UID:b7d66eac4d7f2a6eb4d508a68980dc2a9a2f2306@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:The Legend of Khiimori (PlayStation 5)
 DESCRIPTION:Developer: Aesir Interactive\n\nPublisher: Mindscape\n\nThe Leg
@@ -1760,7 +1715,7 @@ DESCRIPTION:Developer: Aesir Interactive\n\nPublisher: Mindscape\n\nThe Leg
 END:VEVENT
 BEGIN:VEVENT
 UID:d313b3c8c131aa3a4cc6a146ea89bd45fae4b38e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Game of Thrones: War for Westeros (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: PlaySide\n\nClassic real-time strategy in 
@@ -1772,7 +1727,7 @@ DESCRIPTION:Developer/Publisher: PlaySide\n\nClassic real-time strategy in
 END:VEVENT
 BEGIN:VEVENT
 UID:463ba6f0e070556a39369e708421d841a2a3324f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Out of Words (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStat
  ion 5\, Xbox Series X|S)
@@ -1785,7 +1740,7 @@ DESCRIPTION:Developer: Kong Orange\n\nPublisher: Epic Games Publishing\n\nF
 END:VEVENT
 BEGIN:VEVENT
 UID:5671368008a75f8a4a9ba66d6f6c225e1b753559@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Tekken 8: Yujiro Hanma (PC (Microsoft Windows)\, PlayStation 5\, Xb
  ox Series X|S)
@@ -1794,7 +1749,7 @@ DESCRIPTION:Developer: Bandai Namco Studios\n\nPublisher: Bandai Namco Ente
 END:VEVENT
 BEGIN:VEVENT
 UID:2abd40c9cfb4e2466194d6a9dfbb0d7ac1748d83@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Tekken 8: Subsea Lockdown (PC (Microsoft Windows)\, PlayStation 5\,
   Xbox Series X|S)
@@ -1803,7 +1758,7 @@ DESCRIPTION:Developer: Bandai Namco Studios\n\nPublisher: Bandai Namco Ente
 END:VEVENT
 BEGIN:VEVENT
 UID:fb57c096365cafb339977cb2fa69173d7153607e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:SlashZero (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Streetlamp Studio\n\nPublisher: Skystone Games\n\nSl
@@ -1815,7 +1770,7 @@ DESCRIPTION:Developer: Streetlamp Studio\n\nPublisher: Skystone Games\n\nSl
 END:VEVENT
 BEGIN:VEVENT
 UID:386630a5d4850f1ede4cce725347096563f0b192@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Reanimal: The Expanded World - Chapter 3 (Nintendo Switch 2\, PC (M
  icrosoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1824,7 +1779,7 @@ DESCRIPTION:Developer: Tarsier Studios\n\nPublisher: THQ Nordic\n\nhttps://
 END:VEVENT
 BEGIN:VEVENT
 UID:5ab34ae30fdde6578342e412d6f0ab1c54a1db14@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:SnowRunner: Season 20 (PC (Microsoft Windows)\, PlayStation 5\, Xbo
  x Series X|S)
@@ -1835,7 +1790,7 @@ DESCRIPTION:Developer: Saber Interactive\n\nPublisher: Focus Entertainment\
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee8629ed1f48303e482b7598b72236fb48027bf@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Clutch (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Maverick Games\n\nPublisher: Focus Entertainment\n\n
@@ -1846,7 +1801,7 @@ DESCRIPTION:Developer: Maverick Games\n\nPublisher: Focus Entertainment\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:b40663f1fefa9e5e071076c63fa53ed1e6cfe371@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Saw: Genesis (PC (Microsoft Windows))
 DESCRIPTION:Developer: Anshar Studios\, Broken Mirror Games\n\nPublisher: B
@@ -1858,7 +1813,7 @@ DESCRIPTION:Developer: Anshar Studios\, Broken Mirror Games\n\nPublisher: B
 END:VEVENT
 BEGIN:VEVENT
 UID:a1762de4063d0fd3b134ceb9b03c7288c28e2aa5@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:Street Fighter 6: Year 4 - Tifa (Nintendo Switch 2\, PC (Microsoft 
  Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1867,7 +1822,7 @@ DESCRIPTION:Publisher: Capcom\n\nhttps://www.igdb.com/games/street-fighter-
 END:VEVENT
 BEGIN:VEVENT
 UID:2f9bfc8b4c79d12cc24a093138297b155504cf88@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270401
 SUMMARY:Lords of the Fallen II (Nintendo Switch 2\, PC (Microsoft Windows)\
  , PlayStation 5\, Xbox Series X|S)
@@ -1879,7 +1834,7 @@ DESCRIPTION:Developer/Publisher: CI Games\n\nLords of the Fallen 2\, the hi
 END:VEVENT
 BEGIN:VEVENT
 UID:0825e6c7a1c6333b8a4f4dc207f1ee5f7ae04419@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270402
 SUMMARY:Erosion (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: PlotTwist Studios\n\nPublisher: Lyrical Games\n\nYou
@@ -1891,7 +1846,7 @@ DESCRIPTION:Developer: PlotTwist Studios\n\nPublisher: Lyrical Games\n\nYou
 END:VEVENT
 BEGIN:VEVENT
 UID:dea98a9d8f9f5d17edc482b4163f2a9a6b7c3c1d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Exodus (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Archetype Entertainment\n\nPublisher: Wizards of the
@@ -1903,7 +1858,7 @@ DESCRIPTION:Developer: Archetype Entertainment\n\nPublisher: Wizards of the
 END:VEVENT
 BEGIN:VEVENT
 UID:b4dd0f52d9c9f508898da25df5d4e6f9f19781e9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Final Fantasy VII Revelation (Nintendo Switch 2\, PC (Microsoft Win
  dows)\, PlayStation 5\, Xbox Series X|S)
@@ -1922,7 +1877,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:d500eea96e0d72a5303be81eb42738d718aaa1d8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Final Fantasy VII Revelation: Premium Edition (Nintendo Switch 2\, 
  PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1934,7 +1889,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:f9d882ae2bc40ccf51bd3abb965ab3facd8262fa@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:Final Fantasy VII Revelation: Premium Plus Edition (Nintendo Switch
   2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1946,7 +1901,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:e46a790e8b2c3b65a62cff17b4ffbaa314f81f7d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Final Fantasy VII Revelation (Nintendo Switch 2\, PC (Microsoft Win
  dows)\, PlayStation 5\, Xbox Series X|S)
@@ -1965,7 +1920,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:7f85c297bcf191a1b633d7f16aa8cb0ddbcc6b19@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Final Fantasy VII Revelation: Accessory - Reclaimant Choker & Survi
  val Set (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox
@@ -1977,7 +1932,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:fd5422e4ce33631d66672a4a6ebc9df2e55a90be@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Final Fantasy VII Remake Series Trilogy Edition (Nintendo Switch 2\
  , PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -1987,7 +1942,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:34417a91043547620dbc082b30a31fd11b6066d9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Final Fantasy VII Revelation: Summoning Materia - Polydroid Alexand
  er (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Seri
@@ -1999,7 +1954,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:c11c4421d59c9b859d39b3004a4b8a1e11773e26@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Final Fantasy VII Revelation: Armor - Nymphwing Bracelet (Nintendo 
  Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -2009,7 +1964,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:d5e2fdd5a32d8908d023ecafa0811376727ea652@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Final Fantasy VII Revelation: Accessory - Risk Taker's Choker (Nint
  endo Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -2020,7 +1975,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:a02deb8373d1f1871f4d495633fdce76e67a7656@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:Mariachi Legends (Nintendo Switch\, PC (Microsoft Windows)\, PlaySt
  ation 5\, Xbox Series X|S)
@@ -2033,7 +1988,7 @@ DESCRIPTION:Developer: Halberd Studios\n\nPublisher: Freedom Games\n\nMaria
 END:VEVENT
 BEGIN:VEVENT
 UID:6b445cbbf72721eeb897489074b3a22873692ca0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:Pony Island 2: Panda Circus (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Daniel Mullins Games\n\nPony Island 2: Pan
@@ -2044,7 +1999,7 @@ DESCRIPTION:Developer/Publisher: Daniel Mullins Games\n\nPony Island 2: Pan
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff15e10fd7b05a7a3df410ce13dfc865d3e3224@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:Persona 4 Revival (Nintendo Switch 2)
 DESCRIPTION:Developer: P Studio\n\nPublisher: Atlus\, Sega\n\nWho’s on Air?
@@ -2061,7 +2016,7 @@ DESCRIPTION:Developer: P Studio\n\nPublisher: Atlus\, Sega\n\nWho’s on Air?
 END:VEVENT
 BEGIN:VEVENT
 UID:8bdddb272d0e68da123d7fb0474701edf2da535c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:God of War Laufey (PlayStation 5)
 DESCRIPTION:Developer: Santa Monica Studio\n\nPublisher: Sony Interactive E
@@ -2076,7 +2031,7 @@ DESCRIPTION:Developer: Santa Monica Studio\n\nPublisher: Sony Interactive E
 END:VEVENT
 BEGIN:VEVENT
 UID:f4cd9852ea8bae9370410107039910b6d7fd0176@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270520
 SUMMARY:God of War Laufey: Digital Deluxe Edition (PlayStation 5)
 DESCRIPTION:Developer: Santa Monica Studio\n\nPublisher: Sony Interactive E
@@ -2090,7 +2045,7 @@ DESCRIPTION:Developer: Santa Monica Studio\n\nPublisher: Sony Interactive E
 END:VEVENT
 BEGIN:VEVENT
 UID:19171fa9733fc2c311fee4aa99d4a17e467718cb@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:SnowRunner: Season 20 (Nintendo Switch 2)
 DESCRIPTION:Developer: Saber Interactive\n\nPublisher: Focus Entertainment\
@@ -2100,7 +2055,7 @@ DESCRIPTION:Developer: Saber Interactive\n\nPublisher: Focus Entertainment\
 END:VEVENT
 BEGIN:VEVENT
 UID:f3bbd04b330f93341a29a580415c60c6c99e44d5@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Squadron 42 (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Cloud Imperium Games Corporation\n\nTake t
@@ -2116,7 +2071,7 @@ DESCRIPTION:Developer/Publisher: Cloud Imperium Games Corporation\n\nTake t
 END:VEVENT
 BEGIN:VEVENT
 UID:88aafc4d52882b59b0b7bf0b57d5b986128395ca@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Far Cry 3: Classic Edition (Nintendo Switch 2)
 DESCRIPTION:Developer: Ubisoft Montreal\n\nPublisher: Ubisoft Entertainment
@@ -2133,7 +2088,7 @@ DESCRIPTION:Developer: Ubisoft Montreal\n\nPublisher: Ubisoft Entertainment
 END:VEVENT
 BEGIN:VEVENT
 UID:5141ae5795bac9ffb46a7fcbdf212fcb3fd5f47e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Far Cry 3: Blood Dragon - Classic Edition (Nintendo Switch 2)
 DESCRIPTION:Developer: Ubisoft Pune\n\nPublisher: Ubisoft Entertainment\n\n
@@ -2144,7 +2099,7 @@ DESCRIPTION:Developer: Ubisoft Pune\n\nPublisher: Ubisoft Entertainment\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:de32973a13a2e8cb2b37cb05882d080cf076ddb6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Daba: Land of Water Scar (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Dark Star\n\nPublisher: Sony Interactive Entertainme
@@ -2160,7 +2115,7 @@ DESCRIPTION:Developer: Dark Star\n\nPublisher: Sony Interactive Entertainme
 END:VEVENT
 BEGIN:VEVENT
 UID:617d463802d71a5f4c410e2c03ebc2d78cc597a0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Prison Architect 2 (PC (Microsoft Windows)\, PlayStation 5\, Xbox S
  eries X|S)
@@ -2172,7 +2127,7 @@ DESCRIPTION:Developer: Double Eleven\, Kokku\n\nPublisher: Paradox Interact
 END:VEVENT
 BEGIN:VEVENT
 UID:af3479431cb7bb617bd6c68cdeadb61412ad5d98@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Acts of Blood (PC (Microsoft Windows))
 DESCRIPTION:Developer: Eksil Team\n\nPublisher: Big Fan Games\n\nActs of Bl
@@ -2182,7 +2137,7 @@ DESCRIPTION:Developer: Eksil Team\n\nPublisher: Big Fan Games\n\nActs of Bl
 END:VEVENT
 BEGIN:VEVENT
 UID:cd8d9d1c2486f7f36bf681c751c2013728860940@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Turok: Origins (Nintendo Switch 2\, PC (Microsoft Windows)\, PlaySt
  ation 5\, Xbox Series X|S)
@@ -2193,7 +2148,7 @@ DESCRIPTION:Developer/Publisher: Saber Interactive\n\nPlay as the legendary
 END:VEVENT
 BEGIN:VEVENT
 UID:30eacebdad0b0f83c0ac2837fb4cab9adbfc4b59@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:The Last Caretaker (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: Channel37\n\nThe Last Caretaker is a thoug
@@ -2205,8 +2160,20 @@ DESCRIPTION:Developer/Publisher: Channel37\n\nThe Last Caretaker is a thoug
  caretaker
 END:VEVENT
 BEGIN:VEVENT
+UID:ee8d4ec6be167baba82dc761b6d8f31e83e8d22f@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:Clawsome (Nintendo Switch\, PC (Microsoft Windows)\, Xbox Series X|
+ S)
+DESCRIPTION:Developer: Cometa Games\n\nPublisher: Whitethorn Games\n\nContr
+ ol a claw in a chaotic world where grabbing prizes is harder than it looks
+ ! Avoid moving platforms\, disappearing objects\, and unexpected twists wh
+ ile building your own diorama with the trophies you collect.\n\nhttps://ww
+ w.igdb.com/games/clawsome
+END:VEVENT
+BEGIN:VEVENT
 UID:807afd1655d4fc37011458b0b39781e368d6ee28@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Blighted (Nintendo Switch 2\, PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Drinkbox Studios\n\nBattle your way throug
@@ -2217,7 +2184,7 @@ DESCRIPTION:Developer/Publisher: Drinkbox Studios\n\nBattle your way throug
 END:VEVENT
 BEGIN:VEVENT
 UID:63d218eb8487c4c68de49d01241c5da20616d319@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:The Expanse: Osiris Reborn (PC (Microsoft Windows)\, PlayStation 5\
  , Xbox Series X|S)
@@ -2229,7 +2196,7 @@ DESCRIPTION:Developer/Publisher: Owlcat Games\n\nThe Expanse: Osiris Reborn
 END:VEVENT
 BEGIN:VEVENT
 UID:26d341a485eb5b09dcb27dd1ef0ae85873e69cb0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Mega Man: Dual Override (Nintendo Switch\, Nintendo Switch 2\, PC (
  Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -2241,7 +2208,7 @@ DESCRIPTION:Developer/Publisher: Capcom\n\nMega Man returns in 2027 with a
 END:VEVENT
 BEGIN:VEVENT
 UID:eb75a1a80a6bd7e33029dcfa2526ab8dd1b47328@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Perceptum (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S
  )
@@ -2254,7 +2221,7 @@ DESCRIPTION:Developer: Duck Reaction\n\nPublisher: Duck Reaction\, Perp Gam
 END:VEVENT
 BEGIN:VEVENT
 UID:044f5455552df965fe2efbbd226ac38908f1209e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Alien Deathstorm (PC (Microsoft Windows)\, PlayStation 5\, Xbox Ser
  ies X|S)
@@ -2265,7 +2232,7 @@ DESCRIPTION:Developer/Publisher: Rebellion Developments\n\nExplore a devast
 END:VEVENT
 BEGIN:VEVENT
 UID:2d26ea01c6309e85d5ad0ed30245ccb08b50cb30@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Street Fighter 6: Year 4 - Bosch (Nintendo Switch 2\, PC (Microsoft
   Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -2274,7 +2241,7 @@ DESCRIPTION:Publisher: Capcom\n\nhttps://www.igdb.com/games/street-fighter-
 END:VEVENT
 BEGIN:VEVENT
 UID:90199b90c10a963cda822102e9d24a8c2b780a65@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Spyro: A Realm Beyond (Nintendo Switch 2\, PC (Microsoft Windows)\,
   PlayStation 5\, Xbox Series X|S)
@@ -2285,8 +2252,21 @@ DESCRIPTION:Developer: Toys for Bob\n\nPublisher: Activision\n\nTake flight
  www.igdb.com/games/spyro-a-realm-beyond
 END:VEVENT
 BEGIN:VEVENT
+UID:331bf3658327cce2ae101263cdce4b32659c479a@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:Greak 2: Alliance of the Storms (Nintendo Switch\, PC (Microsoft Wi
+ ndows)\, PlayStation 5\, Xbox Series X|S)
+DESCRIPTION:Developer: Navegante Entertainment\n\nPublisher: Team17\n\nGrea
+ k 2 is a hand-drawn co-op metroidvania adventure. After fleeing their inva
+ ded world\, siblings Greak and Adara find themselves in the hostile lands 
+ of Synoraz. Split in parallel dimensions\, they must work together to save
+  the last Storm egg before the ancient species is lost forever\n\nhttps://
+ www.igdb.com/games/greak-2-alliance-of-the-storms
+END:VEVENT
+BEGIN:VEVENT
 UID:ab1d1c66d9ac96c6ada3fda71339c72863b29196@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Lazare's Sacrifice (PC (Microsoft Windows))
 DESCRIPTION:Developer: Dream Reality Interactive\n\nPublisher: Curve Games\
@@ -2298,7 +2278,7 @@ DESCRIPTION:Developer: Dream Reality Interactive\n\nPublisher: Curve Games\
 END:VEVENT
 BEGIN:VEVENT
 UID:f82eab620c01dd4ed64ece415f07a88e71b82ec1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270630
 SUMMARY:Marvel Tokon: Fighting Souls - Year 1 DLC Character: Venom (PC (Mic
  rosoft Windows)\, PlayStation 5)
@@ -2308,7 +2288,7 @@ DESCRIPTION:Developer: Arc System Works\n\nPublisher: Sony Interactive Ente
 END:VEVENT
 BEGIN:VEVENT
 UID:bd3d30e39db037b12a59b03f1ae69f12a5810bab@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270722
 SUMMARY:Corpse Party II: Darkness Distortion (Nintendo Switch\, Nintendo Sw
  itch 2\, PC (Microsoft Windows)\, PlayStation 5)
@@ -2326,7 +2306,7 @@ DESCRIPTION:Developer: Team GrisGris\n\nPublisher: MAGES.\, Marvelous Europ
 END:VEVENT
 BEGIN:VEVENT
 UID:fbf2838d67445424768b1544f7a5e90a41c3f6a5@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Beautiful Light (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Deep Worlds\n\nBeautiful Light is a PvPvP(
@@ -2338,7 +2318,7 @@ DESCRIPTION:Developer/Publisher: Deep Worlds\n\nBeautiful Light is a PvPvP(
 END:VEVENT
 BEGIN:VEVENT
 UID:cf19508dd538c52a328b5d6a640c950383ca5a3c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Spine (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: Nekki\n\nExperience Gun Fu like never befo
@@ -2352,7 +2332,7 @@ DESCRIPTION:Developer/Publisher: Nekki\n\nExperience Gun Fu like never befo
 END:VEVENT
 BEGIN:VEVENT
 UID:a7954f8a5fb74b1a32616de4753c7adbeaeecd9d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Holstin (Nintendo Switch\, Nintendo Switch 2\, PC (Microsoft Window
  s)\, PlayStation 5\, Xbox Series X|S)
@@ -2364,8 +2344,21 @@ DESCRIPTION:Developer: SONKA\n\nPublisher: Team17\n\nA psychological surviv
  om/games/holstin
 END:VEVENT
 BEGIN:VEVENT
+UID:6bc5a8ea189fbee10fcf0d7475b4a1285a201009@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20270930
+SUMMARY:Llamalandia (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStati
+ on 5\, Xbox Series X|S)
+DESCRIPTION:Developer: Paramo Games\n\nPublisher: Raw Fury\n\nIn Llamalandi
+ a you play as a cute Llama that got lost in the mountains\, prepare yourse
+ lf to explore a new world that you have never seen before\, while you emba
+ rk on a magical journey across the Bolivian altiplano\, facing many challe
+ nges in order to find your family and save the rest of your species.\n\nht
+ tps://www.igdb.com/games/llamalandia
+END:VEVENT
+BEGIN:VEVENT
 UID:63369b87f9cc1157a2d028c122d218664f22ea66@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:PVKK: Planetenverteidigungskanonenkommandant (PC (Microsoft Windows
  ))
@@ -2378,7 +2371,7 @@ DESCRIPTION:Developer: Bippinbits\n\nPublisher: Bippinbits\, Kepler Interac
 END:VEVENT
 BEGIN:VEVENT
 UID:08a5bd160a2d474ffa1e8f1a84e43103ce0d8a25@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Threads of Time (Nintendo Switch\, Nintendo Switch 2\, PC (Microsof
  t Windows)\, Xbox Series X|S)
@@ -2390,7 +2383,7 @@ DESCRIPTION:Developer: Riyo Games\n\nPublisher: Balor Games\n\nThreads of T
 END:VEVENT
 BEGIN:VEVENT
 UID:4d2a4a8c34f1943336d28e065d12cd2b3eb6856b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Chronoscript: The Endless End (PC (Microsoft Windows)\, PlayStation
   5\, Xbox Series X|S)
@@ -2402,7 +2395,7 @@ DESCRIPTION:Developer: Deskworks\n\nPublisher: Shueisha Games\n\nChronoscri
 END:VEVENT
 BEGIN:VEVENT
 UID:c0ac0baa9fd612a27bedbf2e69df7ce24403f0eb@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Hunter: The Reckoning - Deathwish (PC (Microsoft Windows)\, PlaySta
  tion 5\, Xbox Series X|S)
@@ -2418,7 +2411,7 @@ DESCRIPTION:Developer: Teyon\n\nPublisher: Nacon\n\nVampires\, Werewolves\,
 END:VEVENT
 BEGIN:VEVENT
 UID:205993809c13e6ac6f918c15fa01d4791569ff9a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:Marvel Tokon: Fighting Souls - Year 1 DLC Character: Jubilee (PC (M
  icrosoft Windows)\, PlayStation 5)
@@ -2428,7 +2421,7 @@ DESCRIPTION:Developer: Arc System Works\n\nPublisher: Sony Interactive Ente
 END:VEVENT
 BEGIN:VEVENT
 UID:aaca8f308a16b80b30961172a467cb5dfa1d562d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271028
 SUMMARY:Showa American Story (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Nekcom\n\nPublisher: 2P Games\n\nShowa American Stor
@@ -2439,7 +2432,7 @@ DESCRIPTION:Developer: Nekcom\n\nPublisher: 2P Games\n\nShowa American Stor
 END:VEVENT
 BEGIN:VEVENT
 UID:24a773c14419ff795be21fa2e3e7357ae5efc5da@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271101
 SUMMARY:Canyons (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: RedRuins Softworks\n\nPublisher: HypeTrain Digital\n
@@ -2450,7 +2443,7 @@ DESCRIPTION:Developer: RedRuins Softworks\n\nPublisher: HypeTrain Digital\n
 END:VEVENT
 BEGIN:VEVENT
 UID:f6016cfe31406151aa921bbb91e8622ea6fc84f6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Wolf Among Us 2 (Nintendo Switch\, Nintendo Switch 2\, PC (Micr
  osoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -2463,7 +2456,7 @@ DESCRIPTION:Developer: Telltale Games\n\nPublisher: PM Studios\n\nThe Wolf
 END:VEVENT
 BEGIN:VEVENT
 UID:53ac94e84bdbb1fea82db2bad42e20a30e7c43a8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Way of Wrath (PC (Microsoft Windows))
 DESCRIPTION:Developer: Animmal\n\nPublisher: Hooded Horse\n\nThe Way of Wra
@@ -2477,7 +2470,7 @@ DESCRIPTION:Developer: Animmal\n\nPublisher: Hooded Horse\n\nThe Way of Wra
 END:VEVENT
 BEGIN:VEVENT
 UID:7010c784f930aa49b01ae5fa4f5c272340f0a816@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Craftopia (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: PocketPair\n\nCraftopia is a game where yo
@@ -2488,7 +2481,7 @@ DESCRIPTION:Developer/Publisher: PocketPair\n\nCraftopia is a game where yo
 END:VEVENT
 BEGIN:VEVENT
 UID:28bb2ade6b17e61176be93a3ed82e9ea6ba82c66@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:State of Decay 3 (PlayStation 5)
 DESCRIPTION:Developer: Undead Labs\n\nPublisher: Secret Mode\n\nUnite to su
@@ -2498,7 +2491,7 @@ DESCRIPTION:Developer: Undead Labs\n\nPublisher: Secret Mode\n\nUnite to su
 END:VEVENT
 BEGIN:VEVENT
 UID:ad90b0817c1b730ca2530eba0dc297a3a45d0916@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Militsioner (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer: TallBoys\n\nPublisher: Critical Reflex\n\nEvery move
@@ -2508,7 +2501,7 @@ DESCRIPTION:Developer: TallBoys\n\nPublisher: Critical Reflex\n\nEvery move
 END:VEVENT
 BEGIN:VEVENT
 UID:47502bf62a5d5f8687d28613042ae606019f77cc@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Ill (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: CLOUT Games\n\nUnleash your survival insti
@@ -2518,7 +2511,7 @@ DESCRIPTION:Developer/Publisher: CLOUT Games\n\nUnleash your survival insti
 END:VEVENT
 BEGIN:VEVENT
 UID:1b88f4163f92dbac1c726f91d2de4224bc2f7056@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Capital Command (PC (Microsoft Windows))
 DESCRIPTION:Developer: Hellride Games\n\nPublisher: Hooded Horse\n\nA singl
@@ -2530,7 +2523,7 @@ DESCRIPTION:Developer: Hellride Games\n\nPublisher: Hooded Horse\n\nA singl
 END:VEVENT
 BEGIN:VEVENT
 UID:26178687a1c17785bd41555b73b26c0dd4d70283@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Fragile Existence (PC (Microsoft Windows))
 DESCRIPTION:Developer: Fragile Continuum\n\nPublisher: Hooded Horse\n\nTake
@@ -2542,7 +2535,7 @@ DESCRIPTION:Developer: Fragile Continuum\n\nPublisher: Hooded Horse\n\nTake
 END:VEVENT
 BEGIN:VEVENT
 UID:3ba15e79f77522a8f5cb8ceed31135af092f4cb3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Lost Wild (PlayStation 5)
 DESCRIPTION:Developer: Great Ape Games\n\nPublisher: Annapurna Interactive\
@@ -2554,7 +2547,7 @@ DESCRIPTION:Developer: Great Ape Games\n\nPublisher: Annapurna Interactive\
 END:VEVENT
 BEGIN:VEVENT
 UID:24925df6b99d837c6330353c508b1958b1db7530@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Mars Tactics (PC (Microsoft Windows))
 DESCRIPTION:Developer: Takibi Games\n\nPublisher: Hooded Horse\n\nClassic t
@@ -2566,7 +2559,7 @@ DESCRIPTION:Developer: Takibi Games\n\nPublisher: Hooded Horse\n\nClassic t
 END:VEVENT
 BEGIN:VEVENT
 UID:0a8054dcfb84a9f0d5a09f524a8f69160c6b32d1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Kingdom Hearts IV (Nintendo Switch 2\, PC (Microsoft Windows)\, Pla
  yStation 5\, Xbox Series X|S)
@@ -2579,7 +2572,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:997441dc84f013a3623ad5e9d50448548f5174de@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Marvel 1943: Rise of Hydra (PC (Microsoft Windows)\, PlayStation 5\
  , Xbox Series X|S)
@@ -2596,7 +2589,7 @@ DESCRIPTION:Developer/Publisher: Skydance New Media\n\nThis narrative-drive
 END:VEVENT
 BEGIN:VEVENT
 UID:537036a6135ed753c0641c51521d0d774beac252@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Long Gone (PC (Microsoft Windows))
 DESCRIPTION:Developer: Hillfort Games\n\nPublisher: Hillfort Games\, Outers
@@ -2608,7 +2601,7 @@ DESCRIPTION:Developer: Hillfort Games\n\nPublisher: Hillfort Games\, Outers
 END:VEVENT
 BEGIN:VEVENT
 UID:941f15d9ef77760002d14c1e7e81513fdc6f27e8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Marvel's Iron Man (PC (Microsoft Windows)\, PlayStation 5\, Xbox Se
  ries X|S)
@@ -2620,7 +2613,7 @@ DESCRIPTION:Developer: Motive Studios\n\nPublisher: Electronic Arts\n\nUnlo
 END:VEVENT
 BEGIN:VEVENT
 UID:0d1904a81aeb60eb8a6f6f5972962205c4aa7da2@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Into the Dead: Our Darkest Days (Nintendo Switch 2\, PC (Microsoft 
  Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -2633,7 +2626,7 @@ DESCRIPTION:Developer: PikPok\n\nPublisher: Boltray Games\, PikPok\n\nTexas
 END:VEVENT
 BEGIN:VEVENT
 UID:9aed9e96d00f7ddc234358405f985d011bb21479@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Gilded Destiny (PC (Microsoft Windows))
 DESCRIPTION:Developer: Aquila Interactive\n\nPublisher: Hooded Horse\n\nGil
@@ -2644,7 +2637,7 @@ DESCRIPTION:Developer: Aquila Interactive\n\nPublisher: Hooded Horse\n\nGil
 END:VEVENT
 BEGIN:VEVENT
 UID:ed648020a21ab4a23571af925e01d242696d2f42@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:DecaPolice (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStatio
  n 5)
@@ -2656,7 +2649,7 @@ DESCRIPTION:Developer/Publisher: LEVEL-5\n\nDecaPolice is a crime-suspense
 END:VEVENT
 BEGIN:VEVENT
 UID:8d3d41becd7410e2540316d5762237d9eacd4f43@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Clockwork Revolution (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer: inXile Entertainment\n\nPublisher: Xbox Game Studios
@@ -2671,7 +2664,7 @@ DESCRIPTION:Developer: inXile Entertainment\n\nPublisher: Xbox Game Studios
 END:VEVENT
 BEGIN:VEVENT
 UID:020dff2f55afbaec5c9227f527ad838a5ba17091@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The God Slayer (PlayStation 5)
 DESCRIPTION:Developer: Pathea Games\n\nThe God Slayer is an open-world acti
@@ -2682,7 +2675,7 @@ DESCRIPTION:Developer: Pathea Games\n\nThe God Slayer is an open-world acti
 END:VEVENT
 BEGIN:VEVENT
 UID:6c978d473cf813cdcac3587ba0f469f8a6c1a3b0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:World of Warcraft: The Last Titan (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Blizzard Entertainment\n\nThe third of thr
@@ -2691,7 +2684,7 @@ DESCRIPTION:Developer/Publisher: Blizzard Entertainment\n\nThe third of thr
 END:VEVENT
 BEGIN:VEVENT
 UID:8349f27322839ab1b1497279e3ee2486772221d2@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Vivarium (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer: Studio Meadowflower\n\nPublisher: Serenity Forge\n\n
@@ -2703,7 +2696,7 @@ DESCRIPTION:Developer: Studio Meadowflower\n\nPublisher: Serenity Forge\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:c8048235d245c027fd74528914529647e8b951a8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Kemuri (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer/Publisher: UNSEEN\n\nKemuri summons you into a realm 
@@ -2716,7 +2709,7 @@ DESCRIPTION:Developer/Publisher: UNSEEN\n\nKemuri summons you into a realm
 END:VEVENT
 BEGIN:VEVENT
 UID:3e063f952428862b395ad945653c87c6416328ec@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Crazy Taxi: World Tour (Nintendo Switch 2\, PC (Microsoft Windows)\
  , PlayStation 5\, Xbox Series X|S)
@@ -2729,7 +2722,7 @@ DESCRIPTION:Developer/Publisher: Sega\n\nIt's time for crazy driving\, craz
 END:VEVENT
 BEGIN:VEVENT
 UID:50e65d63455722fdc1c9ac6cb42ba9673e231f2c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Goblin Cleanup (Nintendo Switch 2\, PC (Microsoft Windows)\, PlaySt
  ation 5\, Xbox Series X|S)
@@ -2740,7 +2733,7 @@ DESCRIPTION:Developer: Crisalu Games\n\nPublisher: Team17\n\nA co-op cleani
 END:VEVENT
 BEGIN:VEVENT
 UID:25c8e779c8753c6ed03003ab49c8968f194de77d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Vindictus: Defying Fate (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Nexon Korea\n\nPublisher: Nexon\n\nis a new high-spe
@@ -2751,7 +2744,7 @@ DESCRIPTION:Developer: Nexon Korea\n\nPublisher: Nexon\n\nis a new high-spe
 END:VEVENT
 BEGIN:VEVENT
 UID:acee5e6b1a5e095e660aca68bc87e4747676528c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Sinking City 2 (Nintendo Switch 2)
 DESCRIPTION:Developer/Publisher: Frogwares\n\nThe Sinking City 2 is a terri
@@ -2762,7 +2755,7 @@ DESCRIPTION:Developer/Publisher: Frogwares\n\nThe Sinking City 2 is a terri
 END:VEVENT
 BEGIN:VEVENT
 UID:2514152f4db5a4c4e0f86916bb3a8b319f9b8e89@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Mops & Mobs: A Sweeping Dungeon Adventure (PC (Microsoft Windows))
 DESCRIPTION:Developer: Rat King Entertainment\n\nMops & Mobs is a humorous 
@@ -2774,7 +2767,7 @@ DESCRIPTION:Developer: Rat King Entertainment\n\nMops & Mobs is a humorous
 END:VEVENT
 BEGIN:VEVENT
 UID:51b5fdbd2aac5f36a505ad651df45ebc3ed0eaf3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Huedini (PC (Microsoft Windows))
 DESCRIPTION:Developer: JuiceGoose\n\nPublisher: Devolver Digital\n\nHuedini
@@ -2786,7 +2779,7 @@ DESCRIPTION:Developer: JuiceGoose\n\nPublisher: Devolver Digital\n\nHuedini
 END:VEVENT
 BEGIN:VEVENT
 UID:e77e11997dc722092c2f7112c5d2d58a4a86a809@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Joy of Creation (PC (Microsoft Windows))
 DESCRIPTION:Developer: Nikson\n\nPublisher: Clickteam\n\nThe classic Five N
@@ -2801,7 +2794,7 @@ DESCRIPTION:Developer: Nikson\n\nPublisher: Clickteam\n\nThe classic Five N
 END:VEVENT
 BEGIN:VEVENT
 UID:29a9d7fe1f1383009979977e02c1ee2754cfd3a1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Kingdom Come: Deliverance II (Nintendo Switch 2)
 DESCRIPTION:Developer: Warhorse Studios\n\nPublisher: Deep Silver\n\nA thri
@@ -2812,7 +2805,7 @@ DESCRIPTION:Developer: Warhorse Studios\n\nPublisher: Deep Silver\n\nA thri
 END:VEVENT
 BEGIN:VEVENT
 UID:a294ee61f6d47232d6c41bad3bea642ed43e2690@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Junxions (PC (Microsoft Windows))
 DESCRIPTION:Developer: CyberStorm\n\nPublisher: Hooded Horse\n\nBuild a tra
@@ -2824,7 +2817,7 @@ DESCRIPTION:Developer: CyberStorm\n\nPublisher: Hooded Horse\n\nBuild a tra
 END:VEVENT
 BEGIN:VEVENT
 UID:08c5fd56742f8b0f69445d0c623170ac9c4b9def@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Cairn (Nintendo Switch 2\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: The Game Bakers\n\nReach a summit never cl
@@ -2836,7 +2829,7 @@ DESCRIPTION:Developer/Publisher: The Game Bakers\n\nReach a summit never cl
 END:VEVENT
 BEGIN:VEVENT
 UID:aa1606df1194a0949394a36db4c0b30cd9e27bd2@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Tenjutsu (Nintendo Switch 2\, PC (Microsoft Windows))
 DESCRIPTION:Developer: Deepnight Games\n\nPublisher: Devolver Digital\n\nIn
@@ -2858,7 +2851,7 @@ DESCRIPTION:Developer: Deepnight Games\n\nPublisher: Devolver Digital\n\nIn
 END:VEVENT
 BEGIN:VEVENT
 UID:a60ef3d71c471f1fcf40df3f644dbee7d876a8fa@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Acts of Blood (PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Eksil Team\n\nPublisher: Big Fan Games\n\nActs of Bl
@@ -2868,7 +2861,7 @@ DESCRIPTION:Developer: Eksil Team\n\nPublisher: Big Fan Games\n\nActs of Bl
 END:VEVENT
 BEGIN:VEVENT
 UID:0fc7089987efd4a2a48ac75fd6f72c6321d88c25@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Eldritch Empathy (PC (Microsoft Windows))
 DESCRIPTION:Developer: Lual Games Kig\n\nPublisher: Team17\n\nLearn the lan
@@ -2879,7 +2872,7 @@ DESCRIPTION:Developer: Lual Games Kig\n\nPublisher: Team17\n\nLearn the lan
 END:VEVENT
 BEGIN:VEVENT
 UID:7679af69f86a9ef2b6420945cfba0648d7efd9a1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Agni: Village of Calamity (PC (Microsoft Windows)\, PlayStation 5\,
   Xbox Series X|S)
@@ -2892,7 +2885,7 @@ DESCRIPTION:Developer: Separuh Interactive\n\nPublisher: Wired Productions\
 END:VEVENT
 BEGIN:VEVENT
 UID:c0dd0d7bc7377c50e40e3dec6bc003cfb0bbde75@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:No\, I'm Not A Human (Nintendo Switch\, PlayStation 5\, Xbox Series
   X|S)
@@ -2903,7 +2896,7 @@ DESCRIPTION:Developer: Trioskaz\n\nPublisher: Critical Reflex\n\nAn intimat
 END:VEVENT
 BEGIN:VEVENT
 UID:0e360b9e63e7d49308595d293f5dedd49ffa3b6c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Fate Trigger (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Saroasis Studios\n\nFate Trigger is a 3D A
@@ -2915,7 +2908,7 @@ DESCRIPTION:Developer/Publisher: Saroasis Studios\n\nFate Trigger is a 3D A
 END:VEVENT
 BEGIN:VEVENT
 UID:be788f6adc321b41cccb8aa8e74a1f176235d32f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Holy Horror Mansion (Nintendo Switch 2\, PC (Microsoft Windows)\, P
  layStation 5)
@@ -2926,7 +2919,7 @@ DESCRIPTION:Developer/Publisher: LEVEL-5\n\nThe young hero\, who lives in a
 END:VEVENT
 BEGIN:VEVENT
 UID:99bbbf0a07d149d6532442a11be01d11e9e04976@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:ArcheAge Chronicles (PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: XLGAMES\n\nExplore Auroria\, a vast and vi
@@ -2937,7 +2930,7 @@ DESCRIPTION:Developer/Publisher: XLGAMES\n\nExplore Auroria\, a vast and vi
 END:VEVENT
 BEGIN:VEVENT
 UID:23452a20973db9a38d92b0c7e71bec1499fc3dcc@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Legend of Khiimori (Xbox Series X|S)
 DESCRIPTION:Developer: Aesir Interactive\n\nPublisher: Mindscape\n\nThe Leg
@@ -2948,7 +2941,7 @@ DESCRIPTION:Developer: Aesir Interactive\n\nPublisher: Mindscape\n\nThe Leg
 END:VEVENT
 BEGIN:VEVENT
 UID:fefc231fbed54b7bafd6a436744d9e75044fb94b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Light of Motiram (PC (Microsoft Windows))
 DESCRIPTION:Developer: Polaris Quest\n\nPublisher: Tencent Games\n\nLight o
@@ -2961,7 +2954,7 @@ DESCRIPTION:Developer: Polaris Quest\n\nPublisher: Tencent Games\n\nLight o
 END:VEVENT
 BEGIN:VEVENT
 UID:1c73f1aa1c2fe3541da8dcd940ebd11e3aedf58d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The War of the Worlds: Siberia (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Mgla\n\nThe year is 1896. The Martian inva
@@ -2974,7 +2967,7 @@ DESCRIPTION:Developer/Publisher: Mgla\n\nThe year is 1896. The Martian inva
 END:VEVENT
 BEGIN:VEVENT
 UID:988c815b944d05bd150fb805109f45ef8c64c716@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Virtua Fighter Crossroads (PC (Microsoft Windows)\, PlayStation 5\,
   Xbox Series X|S)
@@ -2984,7 +2977,7 @@ DESCRIPTION:Developer: Ryu Ga Gotoku Studio\n\nPublisher: Sega\n\nThe newes
 END:VEVENT
 BEGIN:VEVENT
 UID:21c65a8d0bb5d7853a6aae92053da21ba43f6537@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Turok: Origins (Nintendo Switch 2)
 DESCRIPTION:Developer/Publisher: Saber Interactive\n\nPlay as the legendary
@@ -2994,7 +2987,7 @@ DESCRIPTION:Developer/Publisher: Saber Interactive\n\nPlay as the legendary
 END:VEVENT
 BEGIN:VEVENT
 UID:37098ffeed948bd65da6fc16a03d0c301bec60a4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Stage Fright (Nintendo Switch\, Nintendo Switch 2\, PC (Microsoft W
  indows))
@@ -3006,7 +2999,7 @@ DESCRIPTION:Developer: Ghost Town Games\n\nPublisher: Hello Games\n\nFrom t
 END:VEVENT
 BEGIN:VEVENT
 UID:6d9b04c1728d2ee5afa8983d0bf1c30747078a5a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Intergalactic: The Heretic Prophet (PlayStation 5)
 DESCRIPTION:Developer: Naughty Dog\n\nPublisher: Sony Interactive Entertain
@@ -3020,7 +3013,7 @@ DESCRIPTION:Developer: Naughty Dog\n\nPublisher: Sony Interactive Entertain
 END:VEVENT
 BEGIN:VEVENT
 UID:9d89a5c546976224d6d27cc60773a38f1b19b7e0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Golf With Your Friends 2 (Nintendo Switch 2\, PC (Microsoft Windows
  )\, PlayStation 5\, Xbox Series X|S)
@@ -3032,7 +3025,7 @@ DESCRIPTION:Developer: Radical Forge\, Team17\n\nPublisher: Team17\n\nTee o
 END:VEVENT
 BEGIN:VEVENT
 UID:44477d8488aadacda40a98eae16dc08559a12806@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Over the Hill (Nintendo Switch 2\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Funselektor Labs\, Strelka Games\n\nPublisher: Funse
@@ -3043,7 +3036,7 @@ DESCRIPTION:Developer: Funselektor Labs\, Strelka Games\n\nPublisher: Funse
 END:VEVENT
 BEGIN:VEVENT
 UID:cf810bf9bf22aec911515caa5836a8ca25b0269d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Liminal Point (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series
   X|S)
@@ -3055,8 +3048,34 @@ DESCRIPTION:Developer/Publisher: HideWorks\n\nClassic Survival Horror. Draw
  mes/liminal-point
 END:VEVENT
 BEGIN:VEVENT
+UID:0d620ab7ef59fcb16f590cfd2b094dfc8bda69af@overworld-igdb-sync
+DTSTAMP:20261210T035656Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:RockBeasts (Nintendo Switch\, Nintendo Switch 2\, Xbox Series X|S)
+DESCRIPTION:Developer: Lichthund\n\nPublisher: Critical Role\, Team17\n\nLe
+ ad a band of misfits on a roller-coaster ride to stardom in the age of MTV
+ \, rock anthems\, and bad haircuts. ROCKBEASTS is a story-driven\, role-pl
+ aying management game that puts you in the shoes of a manager of an up-and
+ -coming rock band.\n\nRock ‘n’ Roll Band Manager: This band has real poten
+ tial\, but they need your help to live up to it. Their tunes can revolutio
+ nize the music industry and redefine genres - but what good is a great son
+ g if no one hears it? It’s your job to land your clients a record deal and
+  negotiate the terms on their behalf. Will you help them fight for their c
+ reative freedom\, or sell them out to the industry bigwigs?\n\nCoffee and 
+ Cigarettes for Breakfast: Sex\, drugs\, and rock ’n’ roll can only get you
+  so far. Somebody has to make sure the band is in shape to play the next g
+ ig. This is where you come in. Make sure they eat a half-decent meal every
+  now and again\, fix their gear\, get them to rehearse… Hope you like herd
+ ing cats!\n\nDon’t Stop Me Now: It’s your job to book the venue\, finalize
+  the setlist and ensure the gig goes according to the plan. Each successfu
+ l performance is a step toward fame and glory. Sure\, that “club” was just
+  a grimy basement\, and the audience barely outnumbered the band - but eve
+ n rock legends have to start somewhere\, right?\n\nhttps://www.igdb.com/ga
+ mes/rockbeasts
+END:VEVENT
+BEGIN:VEVENT
 UID:c77b51144a144b83f8000468b8678ed13a8da5a3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Hello Sunshine (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Red Thread Games\n\nA survival mystery set
@@ -3068,7 +3087,7 @@ DESCRIPTION:Developer/Publisher: Red Thread Games\n\nA survival mystery set
 END:VEVENT
 BEGIN:VEVENT
 UID:118d48633a2f2f27e87b9ff7535e0268438f05be@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Duskbloods (Nintendo Switch 2)
 DESCRIPTION:Developer: FromSoftware\n\nPublisher: FromSoftware\, Nintendo\n
@@ -3081,7 +3100,7 @@ DESCRIPTION:Developer: FromSoftware\n\nPublisher: FromSoftware\, Nintendo\n
 END:VEVENT
 BEGIN:VEVENT
 UID:5e92ae8692743ff2bba612efca11f9529afd1eea@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Neverway (Nintendo Switch\, PC (Microsoft Windows))
 DESCRIPTION:Developer: Coldblood\n\nPublisher: Coldblood\, Outersloth\n\nAf
@@ -3092,7 +3111,7 @@ DESCRIPTION:Developer: Coldblood\n\nPublisher: Coldblood\, Outersloth\n\nAf
 END:VEVENT
 BEGIN:VEVENT
 UID:2b7681f77d43e074bcc57a702fbeecf90d6efe9f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Ikuma: The Frozen Compass (PC (Microsoft Windows)\, PlayStation 5\,
   Xbox Series X|S)
@@ -3105,7 +3124,7 @@ DESCRIPTION:Developer/Publisher: Mooneye Studios\n\nEmbark on a haunting jo
 END:VEVENT
 BEGIN:VEVENT
 UID:bd23baf6167d559cd7b8b85417a4c48d953216db@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Frostpunk: 1886 (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: 11 bit studios\n\nThe original Frostpunk e
@@ -3116,7 +3135,7 @@ DESCRIPTION:Developer/Publisher: 11 bit studios\n\nThe original Frostpunk e
 END:VEVENT
 BEGIN:VEVENT
 UID:11b24f9172226c6c159108f457b4b9cc0180af8e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Sea of Remnants (PC (Microsoft Windows)\, PlayStation 5\, Xbox Seri
  es X|S)
@@ -3132,7 +3151,7 @@ DESCRIPTION:Developer: Joker Studio\n\nPublisher: NetEase Games\n\nSea of R
 END:VEVENT
 BEGIN:VEVENT
 UID:7edb9066780631935e4b30f4e1bf9bb4cc15e63d@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Out Fishing (PC (Microsoft Windows))
 DESCRIPTION:Developer: Mūn Mūn Games\n\nPublisher: UNIKAT Label\n\nOut Fish
@@ -3145,7 +3164,7 @@ DESCRIPTION:Developer: Mūn Mūn Games\n\nPublisher: UNIKAT Label\n\nOut Fish
 END:VEVENT
 BEGIN:VEVENT
 UID:5da4afec9d6a1df15507625a6d588bce4dcdaa67@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Bloodstained: The Scarlet Engagement (PC (Microsoft Windows)\, Play
  Station 5\, Xbox Series X|S)
@@ -3158,7 +3177,7 @@ DESCRIPTION:Developer: ArtPlay\n\nPublisher: 505 Games\n\nUnravel the dark
 END:VEVENT
 BEGIN:VEVENT
 UID:8baf03a9ddd2e6b1452e593dde1fb3faa78ae16a@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Chronicles: Medieval (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: Raw Power Games\n\nChronicles: Medieval le
@@ -3169,7 +3188,7 @@ DESCRIPTION:Developer/Publisher: Raw Power Games\n\nChronicles: Medieval le
 END:VEVENT
 BEGIN:VEVENT
 UID:eb14af082f767ac0bc9e8bf3e55f6f432754c334@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Into The Unwell (PC (Microsoft Windows))
 DESCRIPTION:Developer: She Was Such A Good Horse\n\nPublisher: Coffee Stain
@@ -3180,7 +3199,7 @@ DESCRIPTION:Developer: She Was Such A Good Horse\n\nPublisher: Coffee Stain
 END:VEVENT
 BEGIN:VEVENT
 UID:815abd6faaba95f06a8155d912aa5c67810a6168@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:At Fate's End (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series
   X|S)
@@ -3193,7 +3212,7 @@ DESCRIPTION:Developer/Publisher: Thunder Lotus\n\nAt Fate’s End is an actio
 END:VEVENT
 BEGIN:VEVENT
 UID:3e7062f37ade75ec4f641d321d5cdbde39ff43ff@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Railborn (PC (Microsoft Windows))
 DESCRIPTION:Developer/Publisher: WashBear Studio\n\nRailborn is a survival 
@@ -3205,7 +3224,7 @@ DESCRIPTION:Developer/Publisher: WashBear Studio\n\nRailborn is a survival
 END:VEVENT
 BEGIN:VEVENT
 UID:0e481fd57aa9d7bad05a4c77c8cf222892c7a8f4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Penguin Colony (PlayStation 5)
 DESCRIPTION:Developer: ORIGAME DIGITAL\n\nPublisher: Fellow Traveller\n\nCo
@@ -3217,7 +3236,7 @@ DESCRIPTION:Developer: ORIGAME DIGITAL\n\nPublisher: Fellow Traveller\n\nCo
 END:VEVENT
 BEGIN:VEVENT
 UID:e78247afa0fb55e3ac05dc922cadbd4168400aa1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Evilbane (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer: Netmarble Monster\n\nPublisher: Netmarble\n\nEvilban
@@ -3229,7 +3248,7 @@ DESCRIPTION:Developer: Netmarble Monster\n\nPublisher: Netmarble\n\nEvilban
 END:VEVENT
 BEGIN:VEVENT
 UID:19e3e966f3ebc36afe6e679a917286931a5c16a7@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Hearth and Harbour (PC (Microsoft Windows))
 DESCRIPTION:Developer: Saltstone Studios\n\nPublisher: Fellow Traveller\n\n
@@ -3241,7 +3260,7 @@ DESCRIPTION:Developer: Saltstone Studios\n\nPublisher: Fellow Traveller\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:b2cc1b2f74acb9ac4ba28c5855980415c743899c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Lift (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Fantastic Signals\n\nPublisher: tinyBuild\n\nYou are
@@ -3253,7 +3272,7 @@ DESCRIPTION:Developer: Fantastic Signals\n\nPublisher: tinyBuild\n\nYou are
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f10c8bf1f4eb61356c2d96dba9dc35c8c010e1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Petit Planet (Nintendo Switch 2)
 DESCRIPTION:Developer: miHoYo\n\nPublisher: Cognosphere\, HoYoverse\n\nPeti
@@ -3264,7 +3283,7 @@ DESCRIPTION:Developer: miHoYo\n\nPublisher: Cognosphere\, HoYoverse\n\nPeti
 END:VEVENT
 BEGIN:VEVENT
 UID:ebfcb268f8527a10bedbb1fff7e3b120d6231fb6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Project Tal (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Madngine\n\nPublisher: Wemade Max\n\nAn open-world a
@@ -3277,7 +3296,7 @@ DESCRIPTION:Developer: Madngine\n\nPublisher: Wemade Max\n\nAn open-world a
 END:VEVENT
 BEGIN:VEVENT
 UID:d69ebc1a0ce9f64620925e3f9d204dcbad35bebc@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Florist (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStati
  on 5)
@@ -3287,7 +3306,7 @@ DESCRIPTION:Developer/Publisher: Unclear Games\n\nA classic survival horror
 END:VEVENT
 BEGIN:VEVENT
 UID:79252b2e48f9c730442b656b07cbdc2687164b5e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Road to Jukai (PC (Microsoft Windows))
 DESCRIPTION:Developer: Endflame\n\nPublisher: tinyBuild\n\nDrive through Ja
@@ -3298,7 +3317,7 @@ DESCRIPTION:Developer: Endflame\n\nPublisher: tinyBuild\n\nDrive through Ja
 END:VEVENT
 BEGIN:VEVENT
 UID:3ddb461125e975c1e132340676cc0cde3c17271e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Free Shepherd (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer/Publisher: Frame Interactive\n\nRun fast and free as 
@@ -3308,7 +3327,7 @@ DESCRIPTION:Developer/Publisher: Frame Interactive\n\nRun fast and free as
 END:VEVENT
 BEGIN:VEVENT
 UID:4b97be50d0c2582c272b387c888e9007fbc8f169@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Decrepit (PC (Microsoft Windows))
 DESCRIPTION:Decrepit is a first-person action game with souls-like combat w
@@ -3318,7 +3337,7 @@ DESCRIPTION:Decrepit is a first-person action game with souls-like combat w
 END:VEVENT
 BEGIN:VEVENT
 UID:a907f765409880681cffb6c85de3ba9f998d1817@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:No Law (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Neon Giant\n\nPublisher: Krafton\n\nWelcome to Port 
@@ -3330,7 +3349,7 @@ DESCRIPTION:Developer: Neon Giant\n\nPublisher: Krafton\n\nWelcome to Port
 END:VEVENT
 BEGIN:VEVENT
 UID:5c6856a4badfc5e1c1bd492334d0dba1919bd736@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Ontos (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Frictional Games\n\nPublisher: Kepler Interactive\n\
@@ -3342,7 +3361,7 @@ DESCRIPTION:Developer: Frictional Games\n\nPublisher: Kepler Interactive\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:d0123e748b034b666bab71fa3e1748dd76882293@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Westlanders (PC (Microsoft Windows))
 DESCRIPTION:Developer: The Breach Studios\n\nPublisher: Team17\n\nForge you
@@ -3354,7 +3373,7 @@ DESCRIPTION:Developer: The Breach Studios\n\nPublisher: Team17\n\nForge you
 END:VEVENT
 BEGIN:VEVENT
 UID:4d77f8e8ab3f705f6b2f968b43815fb1923d6e25@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Dragon Ball: Xenoverse 3 (PC (Microsoft Windows)\, PlayStation 5\, 
  Xbox Series X|S)
@@ -3370,7 +3389,7 @@ DESCRIPTION:Developer: Dimps\n\nPublisher: Bandai Namco Entertainment\n\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:f56220d8e295e40fc0451bc81e0f35ada7844007@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Warlock: Dungeons & Dragons (PC (Microsoft Windows)\, PlayStation 5
  \, Xbox Series X|S)
@@ -3383,7 +3402,7 @@ DESCRIPTION:Developer: Invoke Studios\n\nPublisher: Wizards of the Coast\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:c0e29804cdba77bbfa72bacb1d33bb15ce3c2fa8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Kena: Scars of Kosmora (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: Ember Lab\n\nPublisher: Sony Interactive Entertainme
@@ -3395,7 +3414,7 @@ DESCRIPTION:Developer: Ember Lab\n\nPublisher: Sony Interactive Entertainme
 END:VEVENT
 BEGIN:VEVENT
 UID:ed708cfca0347ad7a438acbfa66412837018bde6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Yakoh: Shinobi Ops (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer: ACQUIRE Corp.\n\nPublisher: Shueisha Games\n\nFour S
@@ -3408,7 +3427,7 @@ DESCRIPTION:Developer: ACQUIRE Corp.\n\nPublisher: Shueisha Games\n\nFour S
 END:VEVENT
 BEGIN:VEVENT
 UID:2a9553ce494ac55b4dc591beb6006e1824049bb8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Rev. Noir (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S
  )
@@ -3420,7 +3439,7 @@ DESCRIPTION:Developer: ILCA\n\nPublisher: Konami\n\nDrawn together by chanc
 END:VEVENT
 BEGIN:VEVENT
 UID:deee7f250143cb94b546cc19a0052a82a4178524@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Pokémon Waves (Nintendo Switch 2)
 DESCRIPTION:Developer: Game Freak\n\nPublisher: Nintendo\, The Pokémon Comp
@@ -3434,7 +3453,7 @@ DESCRIPTION:Developer: Game Freak\n\nPublisher: Nintendo\, The Pokémon Comp
 END:VEVENT
 BEGIN:VEVENT
 UID:edfeda2d706b36e29768b351278a9e381d90b793@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Pokémon Winds (Nintendo Switch 2)
 DESCRIPTION:Developer: Game Freak\n\nPublisher: Nintendo\, The Pokémon Comp
@@ -3448,7 +3467,7 @@ DESCRIPTION:Developer: Game Freak\n\nPublisher: Nintendo\, The Pokémon Comp
 END:VEVENT
 BEGIN:VEVENT
 UID:66a60ba73392d96f1f0aac904bde1771a66828a2@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Artificial Detective (PC (Microsoft Windows)\, PlayStation 5\, Xbox
   Series X|S)
@@ -3461,7 +3480,7 @@ DESCRIPTION:Developer/Publisher: VIVIX\n\nArtificial Detective is a third-p
 END:VEVENT
 BEGIN:VEVENT
 UID:290889296cd7ced4ea5723097890b6781fda3ff7@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Crop (PC (Microsoft Windows))
 DESCRIPTION:Developer: Carbonara Games\n\nPublisher: 11 bit studios\n\nA gr
@@ -3473,7 +3492,7 @@ DESCRIPTION:Developer: Carbonara Games\n\nPublisher: 11 bit studios\n\nA gr
 END:VEVENT
 BEGIN:VEVENT
 UID:856b56cc31839f03961e9a3042acf34ec3bc46a0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Snack World: Reloaded (Nintendo Switch 2\, PC (Microsoft Windows)\,
   PlayStation 5)
@@ -3482,7 +3501,7 @@ DESCRIPTION:Developer/Publisher: LEVEL-5\n\nhttps://www.igdb.com/games/snac
 END:VEVENT
 BEGIN:VEVENT
 UID:2fd3feb9e686f3e108598f53542b33792a94dec4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Witcher 3: Wild Hunt - Songs of the Past (Nintendo Switch 2\, P
  C (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -3497,7 +3516,7 @@ DESCRIPTION:Developer: CD Projekt RED\, Fool’s Theory\n\nPublisher: CD Proj
 END:VEVENT
 BEGIN:VEVENT
 UID:df8226014c50b873d55ddbe657741e2a1dbf8132@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Resident Evil Veronica (Nintendo Switch 2\, PC (Microsoft Windows)\
  , PlayStation 5\, Xbox Series X|S)
@@ -3510,7 +3529,7 @@ DESCRIPTION:Developer: Capcom Development Division 1\n\nPublisher: Capcom\n
 END:VEVENT
 BEGIN:VEVENT
 UID:c9f25230e8f83ccd84e6b6a442f1521e4bd9b3e0@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Guild Wars 3 (PC (Microsoft Windows)\, PlayStation 5)
 DESCRIPTION:Developer/Publisher: ArenaNet®\n\nGuild Wars 3 is an action-adv
@@ -3523,7 +3542,7 @@ DESCRIPTION:Developer/Publisher: ArenaNet®\n\nGuild Wars 3 is an action-adv
 END:VEVENT
 BEGIN:VEVENT
 UID:cf883d7b71f5142e49107b8d859589224d8db787@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Monster Hunter Wilds: Ascendance (Nintendo Switch 2\, PC (Microsoft
   Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -3533,7 +3552,7 @@ DESCRIPTION:Publisher: Capcom\n\nMassive expansion\, Monster Hunter Wilds:
 END:VEVENT
 BEGIN:VEVENT
 UID:a19a0cc8fb65ced1384865b6d596cdc811cc9946@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Burn-9 (PC (Microsoft Windows))
 DESCRIPTION:Developer: 14 Hours Productions\n\nPublisher: Fellow Traveller\
@@ -3545,7 +3564,7 @@ DESCRIPTION:Developer: 14 Hours Productions\n\nPublisher: Fellow Traveller\
 END:VEVENT
 BEGIN:VEVENT
 UID:7cd4f0045417af6f77639fd603fef3e50f3ee500@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:My Cannibal Family (PC (Microsoft Windows)\, PlayStation 5\, Xbox S
  eries X|S)
@@ -3557,7 +3576,7 @@ DESCRIPTION:Developer: Wolf & Wood Interactive\n\nPublisher: Raw Fury\n\nYo
 END:VEVENT
 BEGIN:VEVENT
 UID:f17c7d1e873a46c5563cda0785dbf6bad8e87d2f@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Bad Magpie (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer/Publisher: Milktooth\n\nYou are a magpie with one win
@@ -3567,7 +3586,7 @@ DESCRIPTION:Developer/Publisher: Milktooth\n\nYou are a magpie with one win
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce38be679d2ed31cde8ca405b7aad84e560ef6e@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Senua (PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
 DESCRIPTION:Developer: Ninja Theory\n\nPublisher: Xbox Game Studios\n\nA Ce
@@ -3579,7 +3598,7 @@ DESCRIPTION:Developer: Ninja Theory\n\nPublisher: Xbox Game Studios\n\nA Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:6208752bd0e2e9eab1fc72ce3c46429342a022d8@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Magicians: The Devil's Deal (PC (Microsoft Windows)\, PlayStation 5
  \, Xbox Series X|S)
@@ -3592,7 +3611,7 @@ DESCRIPTION:Developer: Uppercut Games\n\nPublisher: Focus Entertainment\n\n
 END:VEVENT
 BEGIN:VEVENT
 UID:0799b0b3bbef1b5b54b684936108d56cfbc06c15@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Red Kiss (PC (Microsoft Windows)\, Xbox Series X|S)
 DESCRIPTION:Developer: Wispfire\n\nPublisher: Fellow Traveller\n\nDispatch 
@@ -3603,7 +3622,7 @@ DESCRIPTION:Developer: Wispfire\n\nPublisher: Fellow Traveller\n\nDispatch
 END:VEVENT
 BEGIN:VEVENT
 UID:911d2dc138d3252e8486a29fa28904ff82a0ff63@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Xenoblade Genesis (Nintendo Switch 2)
 DESCRIPTION:Developer: Monolith Soft\n\nPublisher: Nintendo\n\nA new beginn
@@ -3612,7 +3631,7 @@ DESCRIPTION:Developer: Monolith Soft\n\nPublisher: Nintendo\n\nA new beginn
 END:VEVENT
 BEGIN:VEVENT
 UID:bf2069bb5095b3f4551229418d77e5dd095605c6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Pikuniku 2 (Nintendo Switch 2\, PC (Microsoft Windows))
 DESCRIPTION:Developer: Sectordub\n\nPublisher: Devolver Digital\n\nAbsurd p
@@ -3623,7 +3642,7 @@ DESCRIPTION:Developer: Sectordub\n\nPublisher: Devolver Digital\n\nAbsurd p
 END:VEVENT
 BEGIN:VEVENT
 UID:61bc2630e039d3954427fb64ca2ed9554fef302c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Pokémon Pokopia: Part 3 (Nintendo Switch 2)
 DESCRIPTION:Developer: Game Freak\, Omega Force\n\nPublisher: Nintendo\, Th
@@ -3631,7 +3650,7 @@ DESCRIPTION:Developer: Game Freak\, Omega Force\n\nPublisher: Nintendo\, Th
 END:VEVENT
 BEGIN:VEVENT
 UID:573a3715b4d2f616c5cc1cd1936572fab3d30d9b@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Hyperdrop (PC (Microsoft Windows))
 DESCRIPTION:Publisher: Devolver Digital\n\nBuild impossible scoring machine
@@ -3641,7 +3660,7 @@ DESCRIPTION:Publisher: Devolver Digital\n\nBuild impossible scoring machine
 END:VEVENT
 BEGIN:VEVENT
 UID:c27e4ec10f06aac4580f46dcd17e413eb8cec1d6@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Age Twisters (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStat
  ion 5\, Xbox Series X|S)
@@ -3654,7 +3673,7 @@ DESCRIPTION:Developer: Piccolo Studio\n\nPublisher: Krafton\n\nAge Twisters
 END:VEVENT
 BEGIN:VEVENT
 UID:fba315c0c7680ec8d608edbc7ec170374b3b0a12@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Tom Clancy's Rainbow 6 Tactics (PC (Microsoft Windows)\, PlayStatio
  n 5\, Xbox Series X|S)
@@ -3666,7 +3685,7 @@ DESCRIPTION:Developer: Ubisoft Paris\n\nPublisher: Ubisoft Entertainment\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:682d3af1161fb23856743b10904e468b39b888bb@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:LEGO Skylines (Nintendo Switch 2)
 DESCRIPTION:Developer: Iceflake Studios\n\nPublisher: Paradox Interactive\n
@@ -3678,7 +3697,7 @@ DESCRIPTION:Developer: Iceflake Studios\n\nPublisher: Paradox Interactive\n
 END:VEVENT
 BEGIN:VEVENT
 UID:786d41d5798dcd73afb450e90baf70f13fd971f4@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Heroes of Might and Magic III Remake (PC (Microsoft Windows)\, Play
  Station 5\, Xbox Series X|S)
@@ -3693,21 +3712,8 @@ DESCRIPTION:Developer: Ubisoft Chengdu\, Ubisoft Shanghai\n\nPublisher: Ubi
  www.igdb.com/games/heroes-of-might-and-magic-iii-remake
 END:VEVENT
 BEGIN:VEVENT
-UID:cf33ae59f0d068f954c0a877928538b611c3bcb9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
-DTSTART;VALUE=DATE:20271231
-SUMMARY:Greak 2: Alliance of the Storms (Nintendo Switch\, PC (Microsoft Wi
- ndows)\, PlayStation 5\, Xbox Series X|S)
-DESCRIPTION:Developer: Navegante Entertainment\n\nPublisher: Team17\n\nGrea
- k 2 is a hand-drawn co-op metroidvania adventure. After fleeing their inva
- ded world\, siblings Greak and Adara find themselves in the hostile lands 
- of Synoraz. Split in parallel dimensions\, they must work together to save
-  the last Storm egg before the ancient species is lost forever\n\nhttps://
- www.igdb.com/games/greak-2-alliance-of-the-storms
-END:VEVENT
-BEGIN:VEVENT
 UID:4164891fe7bf21f712a64cbce936ecc907eaa5fc@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Kingdom III: Rising Realms (Nintendo Switch 2\, PC (Microsoft Windo
  ws)\, PlayStation 5\, Xbox Series X|S)
@@ -3719,7 +3725,7 @@ DESCRIPTION:Developer: Fury Studios\n\nPublisher: Raw Fury\n\nProtect your
 END:VEVENT
 BEGIN:VEVENT
 UID:22bdacc0a75cbfdb412a8d2b76171f76ced5daf3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Uncanyon (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 
  5\, Xbox Series X|S)
@@ -3730,7 +3736,7 @@ DESCRIPTION:Developer: Graceful Decay\n\nPublisher: Annapurna Interactive\n
 END:VEVENT
 BEGIN:VEVENT
 UID:85f99719d4e010719205e27dedbb56866e9efe31@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Final Fantasy VII Revelation: Story Expansion Pass (Nintendo Switch
   2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -3742,7 +3748,7 @@ DESCRIPTION:Developer: Square Enix Creative Studio 1\n\nPublisher: Square E
 END:VEVENT
 BEGIN:VEVENT
 UID:79653ec34970b9cad7075ad3aeec976cb13c0830@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Ondeh Ondeh Kaya's Tasty Tale (Nintendo Switch 2\, PC (Microsoft Wi
  ndows)\, PlayStation 5\, Xbox Series X|S)
@@ -3755,7 +3761,7 @@ DESCRIPTION:Developer: Metronomik\n\nPublisher: Bandai Namco Entertainment\
 END:VEVENT
 BEGIN:VEVENT
 UID:59dd43e19edd884005c25cbb5e26568a79d8c277@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Professor Layton and the Curious Village Remake (Nintendo Switch\, 
  Nintendo Switch 2\, PC (Microsoft Windows)\, PlayStation 5)
@@ -3764,7 +3770,7 @@ DESCRIPTION:Developer/Publisher: LEVEL-5\n\nhttps://www.igdb.com/games/prof
 END:VEVENT
 BEGIN:VEVENT
 UID:c6aa5af85bd7272683d683847943ffdbe8eb8cd1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Mayhem À La Carte (PC (Microsoft Windows))
 DESCRIPTION:Developer: INGAME STUDIOS\n\nPublisher: 505 Games\n\nCook\, fig
@@ -3775,7 +3781,7 @@ DESCRIPTION:Developer: INGAME STUDIOS\n\nPublisher: 505 Games\n\nCook\, fig
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff05a39cfa0c9a72376740df63f23b2660b55f3@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Sid Meier's Civilization VII: Earthrise (Nintendo Switch\, Nintendo
   Switch 2\, PC (Microsoft Windows)\, PlayStation 5\, Xbox Series X|S)
@@ -3787,7 +3793,7 @@ DESCRIPTION:Developer: Firaxis Games\n\nPublisher: 2K\n\nPrepare your empir
 END:VEVENT
 BEGIN:VEVENT
 UID:3ea62c345c2dad4ba9ffb4ac7e4fca054d81493c@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Little Prince Tyger (PC (Microsoft Windows))
 DESCRIPTION:Developer: Saltitude Games\n\nPublisher: Team17\n\nCombine arch
@@ -3797,7 +3803,7 @@ DESCRIPTION:Developer: Saltitude Games\n\nPublisher: Team17\n\nCombine arch
 END:VEVENT
 BEGIN:VEVENT
 UID:b09625a41c88bc6f3d558898d60cb56b0510b2a1@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:The Escapists 3 (Nintendo Switch 2\, PC (Microsoft Windows)\, PlayS
  tation 5\, Xbox Series X|S)
@@ -3809,7 +3815,7 @@ DESCRIPTION:Developer/Publisher: Team17\n\nPlan ridiculous prison breaks\,
 END:VEVENT
 BEGIN:VEVENT
 UID:c40ce2a7d5619acbfaf2fe054a34e9892af9a450@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:All Army Attack (PC (Microsoft Windows))
 DESCRIPTION:Developer: Blacklight Games\n\nPublisher: Devolver Digital\n\nH
@@ -3820,7 +3826,7 @@ DESCRIPTION:Developer: Blacklight Games\n\nPublisher: Devolver Digital\n\nH
 END:VEVENT
 BEGIN:VEVENT
 UID:40c6625d86b9e97ba4f4e330543793f86bd767f9@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Symphony of War II: Dominion (PC (Microsoft Windows))
 DESCRIPTION:Developer: Dancing Dragon Games\n\nPublisher: Hooded Horse\n\nS
@@ -3839,7 +3845,7 @@ DESCRIPTION:Developer: Dancing Dragon Games\n\nPublisher: Hooded Horse\n\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:30d9cc2f80cc91d52abe0404c6fc547ed7406127@overworld-igdb-sync
-DTSTAMP:20261208T235537Z
+DTSTAMP:20261210T035656Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:Gladiatoria (PC (Microsoft Windows))
 DESCRIPTION:Developer: Grenaa Games\n\nPublisher: Hooded Horse\n\nFortune f
